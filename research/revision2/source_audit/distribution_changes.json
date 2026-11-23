@@ -1,0 +1,19 @@
+{
+  "kogansemitic.csv": {
+    "rows": 928,
+    "sha256": "855dae7b55c45c070a6d26b238aa427fac05b24ee0e3aae272a0c8da3abe927d",
+    "action": "omitted from new distribution; private historical copy retained"
+  },
+  "screen_pairs.csv.gz": {
+    "original_rows": 13024,
+    "retained_rows": 12958,
+    "omitted_kogan_rows": 66,
+    "action": "Kogan per-pair evidence removed; historical aggregate results not rewritten"
+  },
+  "screen_pairs_all.csv.gz": {
+    "original_rows": 13024,
+    "retained_rows": 12958,
+    "omitted_kogan_rows": 66,
+    "action": "Kogan per-pair evidence removed; historical aggregate results not rewritten"
+  }
+}

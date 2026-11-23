@@ -1,0 +1,379 @@
+{
+  "source": "tresoldi/prototypes, glottogenera/revision2; copied pre-existing scientific outputs for v1.4.0",
+  "files": [
+    {
+      "path": "comparison/summary.csv",
+      "sha256": "746dfeaa891ba72a8420013f4eb3cefbf3525b88761aaf0cfdaafdecf14ffcd1"
+    },
+    {
+      "path": "comparison/write_report.py",
+      "sha256": "2710c5a18d7f2691dcb37f2b0712aee82845386db079f152b281506f774974e1"
+    },
+    {
+      "path": "comparison/curves.json",
+      "sha256": "c7cdf567c441e23ab99e42482280dc214b0e09dca5d95e9de4d657851f9087d9"
+    },
+    {
+      "path": "comparison/per_family.csv",
+      "sha256": "f5f39d9b8df29922e73b8325ea31d827e8553b62dfa24a1982c5c8f00890e2ea"
+    },
+    {
+      "path": "comparison/results.json",
+      "sha256": "fcfe3be56c625e100d44c8b502a0fa859815fe3a96fce50c8cf91161859df2b6"
+    },
+    {
+      "path": "comparison/held_out_families.csv",
+      "sha256": "a7218aaf17fb1bca967b1278d25d8089b2136dec0ffe245014d02734d118217f"
+    },
+    {
+      "path": "comparison/report.md",
+      "sha256": "374f04f0727fed4ee3c1edfcd78ac34efcf41793186ea0ac39043e4bf94b0771"
+    },
+    {
+      "path": "lexical_profile/selected_doculects.csv",
+      "sha256": "0df6cabb4877c9f3dbb956d625e04d0ab999fd7cb09bf0b279ac4257fa158570"
+    },
+    {
+      "path": "lexical_profile/baseline_scorer.json",
+      "sha256": "833ab0edc71d0f617b59e49f0a117e4af1f031a8f95acbcd26dd8352d87c00ce"
+    },
+    {
+      "path": "lexical_profile/inventory.json",
+      "sha256": "dc99a71191f5b9c20afbd3918642c5aa9abe24f3e2211d5912eb47504121e2c8"
+    },
+    {
+      "path": "lexical_profile/profile.json",
+      "sha256": "0d4b3fa1c359715b881d15015cda65eb72503046fe090e1f38acb1bbdf141784"
+    },
+    {
+      "path": "lexical_profile/experiment_design.md",
+      "sha256": "a8c29912157758d46c1514ae54ca6a09b4de7bbb59faa79a1b1921eecad09907"
+    },
+    {
+      "path": "lexical_profile/report.md",
+      "sha256": "b7c50ef37ab30873534a30021ae15059ced5b0c1a68a07520e854cea93dfe4f7"
+    },
+    {
+      "path": "lexical_sensitivity/summary.csv",
+      "sha256": "e131fe96e0e1f896be0aa0b6737b27d9632545df1c496b55fb7c1a912a45535e"
+    },
+    {
+      "path": "lexical_sensitivity/write_report.py",
+      "sha256": "00923699d6e97908dbde08b4cf1767c6b75c916ba80afa59a300fa154a1688f4"
+    },
+    {
+      "path": "lexical_sensitivity/language25_nodes.json",
+      "sha256": "c2575372b19dbecb91489655bb92c502d5b1e55f4a3c182dd6759af473fe6d53"
+    },
+    {
+      "path": "lexical_sensitivity/language15_nodes.json",
+      "sha256": "2d2e07151bda39653e1fd221c1dbe952a623644660cfa484e908c5bf05aebfc7"
+    },
+    {
+      "path": "lexical_sensitivity/loans_reselected_nodes.json",
+      "sha256": "266cd5831584a7978459e6f67e366b3685e04ff3dd528c5a8faa1d492f014525"
+    },
+    {
+      "path": "lexical_sensitivity/joint15_nodes.json",
+      "sha256": "53f1b1d575629abf756ca882ec46943fd4b2428c204bebdbcd941dc554e06a14"
+    },
+    {
+      "path": "lexical_sensitivity/reference_nodes.json",
+      "sha256": "9ea480c736568537746a44daa7c7fee64a037be640faac5a7dd6d5278584a645"
+    },
+    {
+      "path": "lexical_sensitivity/results.json",
+      "sha256": "c9849e3a756a157c203b43adfba3a4e48c77434104bf62e1e95fcb7d1ce16190"
+    },
+    {
+      "path": "lexical_sensitivity/overlap25_nodes.json",
+      "sha256": "d7de44204f26510a039ab2fb8d46c670646f1a3027e0483c75f836d4a49a4488"
+    },
+    {
+      "path": "lexical_sensitivity/overlap15_nodes.json",
+      "sha256": "a0a39df01753ebad69875cdcee58edf83988ae53c2a3d8b9c066a6f2a65c8137"
+    },
+    {
+      "path": "lexical_sensitivity/loan_selection_partition_checks.json",
+      "sha256": "f4da0c2c2c931bc4d42942a7313cdcd8b9ac4bd94ae7ed2d2163df29729f62d9"
+    },
+    {
+      "path": "lexical_sensitivity/loans_fixed_doculects_nodes.json",
+      "sha256": "037640bd40a7062dbfa7b7a09595938c9b123ea85f6be1424113960cfe00496c"
+    },
+    {
+      "path": "lexical_sensitivity/report.md",
+      "sha256": "52a7481836c1b268eed1f006f697b4c4cc0c7fc53e25371178e3cc73d9084d91"
+    },
+    {
+      "path": "lexical_retraining/summary.csv",
+      "sha256": "11cf93211baa1b2f5607e63926a917cb32824d1c0bb4340b412fad7f6e374dc6"
+    },
+    {
+      "path": "lexical_retraining/write_report.py",
+      "sha256": "e429c8a9896e5234cd2c61db0588e6bfbe51b6b0c84209778a78bd6aa02a3d7d"
+    },
+    {
+      "path": "lexical_retraining/language25_nodes.json",
+      "sha256": "bbc3174e730deed4033e85b14974f430b98aec4b7adcb77d6fe46907f4321fd0"
+    },
+    {
+      "path": "lexical_retraining/loans_fixed_doculects_scorer.json",
+      "sha256": "a67e1fedc2c9146d7671ae010d07f1772666d30ee299d777f48fb16b511a52a4"
+    },
+    {
+      "path": "lexical_retraining/language25_scorer.json",
+      "sha256": "5fcf846400a67c7f971d10be39a7dc98fc5dffe5a265cfcd7955315a978b344d"
+    },
+    {
+      "path": "lexical_retraining/language15_nodes.json",
+      "sha256": "387353480ef8a498beb4ae1ffb1607ddc5b287ec4143b559093a5544b5883dc8"
+    },
+    {
+      "path": "lexical_retraining/loans_reselected_nodes.json",
+      "sha256": "9ca071f6aced664dbd47837ad59b462e7fdab1ea1e27ef9eb860bba375c8b06e"
+    },
+    {
+      "path": "lexical_retraining/joint15_nodes.json",
+      "sha256": "ec63f00eb177250b6ac656c41dbc1ac05accef6ad7a5bf56c0ec7ea127120c87"
+    },
+    {
+      "path": "lexical_retraining/results.json",
+      "sha256": "d592185e17eca362412df7d22cf6550b58fc015d9b7e882af407a722afc91dad"
+    },
+    {
+      "path": "lexical_retraining/loans_reselected_scorer.json",
+      "sha256": "2bf8c2588ce665a90c720ed9cdd0917163e0aa1ed6496610f8333bef180d0d39"
+    },
+    {
+      "path": "lexical_retraining/language15_scorer.json",
+      "sha256": "6385e9f4c94f635b262841f7539f99a605e1061806cb56a22418eb432182686a"
+    },
+    {
+      "path": "lexical_retraining/loans_fixed_doculects_nodes.json",
+      "sha256": "339f73266978ecbe87e98b9112e433069b851f9c4fbacbfcac3e020eeb48532f"
+    },
+    {
+      "path": "lexical_retraining/report.md",
+      "sha256": "09338f68c1f355f0eb92ee9e747521e9aa6177ed3db7118180da79cfbcd381d0"
+    },
+    {
+      "path": "tree_resolution/own_recalibrated_strata.csv",
+      "sha256": "1341834f63658ab07e99afa787d7d097817bc8009d4d1d4eb10ad57c7bd75b54"
+    },
+    {
+      "path": "tree_resolution/summary.csv",
+      "sha256": "322f78ca5bad297db5b22c1fcdd0c3c1cc1458ede01ad3c3ecaf13c14dd4de0a"
+    },
+    {
+      "path": "tree_resolution/contract_10_20261122_nodes.json",
+      "sha256": "70d4d8ffa461ea431739d4d679ff50317a7e56cfafb5a40b7285eb0053bb17f7"
+    },
+    {
+      "path": "tree_resolution/contract_10_20261121_nodes.json",
+      "sha256": "2880dea4fb7d6279891f7e355c122914570aeccbe913279b1d65957725d6b68a"
+    },
+    {
+      "path": "tree_resolution/contract_25_20261122_parent.json",
+      "sha256": "86778b241c349c334d72c82f4f13e64599188f84ebfb6ad6d754b7fca057c5dd"
+    },
+    {
+      "path": "tree_resolution/contract_10_20261120_parent.json",
+      "sha256": "7f2349fa6f8a63a60ff0714098c2b1f19ae9300c50a71bcc141554b113b92d15"
+    },
+    {
+      "path": "tree_resolution/results.json",
+      "sha256": "17bf32a935f0b87853b3c0c1f48c85eb4e36f9d99cc3a9f5c1ec4ef8c4a26717"
+    },
+    {
+      "path": "tree_resolution/contract_25_20261122_nodes.json",
+      "sha256": "5c02b0fe41dc5c73f3bd57988695885747dde7cff20db8dab1b195d052671cb5"
+    },
+    {
+      "path": "tree_resolution/distinct_clade_losses.csv",
+      "sha256": "9b17c7ed2887c8e2d9d89ec5b0c7e2ac3ff9b235292c13bf6511e89493b2fa76"
+    },
+    {
+      "path": "tree_resolution/contract_25_20261120_parent.json",
+      "sha256": "3b29080fd74ca6af83fbcde96b5a937379bbe6966519ca513a98ba44f515a843"
+    },
+    {
+      "path": "tree_resolution/contract_25_20261121_nodes.json",
+      "sha256": "1816d6ab59eddf32a061de3c6abb812a07372d25dc64305670be709df456362c"
+    },
+    {
+      "path": "tree_resolution/summarize.py",
+      "sha256": "a165db0f958f007205e95e28f2c5b94b7bf27dbdbacd6884dc29ec43b122e176"
+    },
+    {
+      "path": "tree_resolution/contract_10_20261121_parent.json",
+      "sha256": "d6d278855072b99bfedae7bd7ba5e370f983840c461323a84c490efe01807fe4"
+    },
+    {
+      "path": "tree_resolution/contract_25_20261120_nodes.json",
+      "sha256": "434208343511631e536ade153b68cfbe189da9b38915bc2a337c31fcd1b07e52"
+    },
+    {
+      "path": "tree_resolution/contract_10_20261122_parent.json",
+      "sha256": "e9e4ae567fa1c344a5f5ebf076d269e086e33f3e3c4d8d1a0fd1f39e19d75b6f"
+    },
+    {
+      "path": "tree_resolution/contract_25_20261121_parent.json",
+      "sha256": "5fee641b217f2299d9c59e4e04ab2f79c3fe7a3471ef83cee858f51c6ffe3f57"
+    },
+    {
+      "path": "tree_resolution/contract_10_20261120_nodes.json",
+      "sha256": "00eae9538dbb31a081e6b2b3ace33f901e30704d7c2bda928e6779e8f4dcf7a6"
+    },
+    {
+      "path": "tree_resolution/all_family_contractions.csv",
+      "sha256": "910b8a817c9cd2b52a4cc1a7634379c0368bf0d1771deb2fbfbebf7e4cac0b13"
+    },
+    {
+      "path": "tree_resolution/family_contractions.csv",
+      "sha256": "a2c90227599c1f42387e24294c1d9d92ca67039c399516e3631048067e5550ee"
+    },
+    {
+      "path": "tree_resolution/report.md",
+      "sha256": "502e2a97b8aa610a39b83404c526aa9c0d73d0edafe40ba758438defbacacd55"
+    },
+    {
+      "path": "sparse_descendants/results.json",
+      "sha256": "e9aef72718fe42ea5e1e1820996d8723c7a07b59b17876d4ca3b5d091420b354"
+    },
+    {
+      "path": "sparse_descendants/genera.csv",
+      "sha256": "be8b93ae4bc3c3d8d91caf6dbcd8b8e9a84f3eac4801d6645dfbf6f20b143f2b"
+    },
+    {
+      "path": "sparse_descendants/report.md",
+      "sha256": "369e5c671f160923730ac4137d9048a4301781346631ba073af7441c868977c9"
+    },
+    {
+      "path": "age_assessment/write_report.py",
+      "sha256": "88c52936cb016fcbf4901ea41b81a8da978446a26c7200f2b3cc025cc4a45232"
+    },
+    {
+      "path": "age_assessment/genus_ages.csv",
+      "sha256": "8d144e88d5f684d212b9600067fcb35d7c04186e66130351a37e8b94dafdcbd4"
+    },
+    {
+      "path": "age_assessment/results.json",
+      "sha256": "fc62d7308b9c6c7f7d2a0ee7013b07aab03427ddfcef4c517366715d1116b1f7"
+    },
+    {
+      "path": "age_assessment/tip_mapping.csv",
+      "sha256": "b04d793b6f55beea70b6c6f09467221aa52986305c54df43d508b6ea684421a2"
+    },
+    {
+      "path": "age_assessment/report.md",
+      "sha256": "dbc9e91984d76733a1d5cd0c80926110bc7b097af0e19c5dd237926f544f9ebe"
+    },
+    {
+      "path": "age_assessment/reproduced/ages.json",
+      "sha256": "042610eaf5423e8e3ba6909db7408e74b50cc83fb8c2fb5be2eab7d41ef1ee31"
+    },
+    {
+      "path": "review_followup/calibration_sensitivity.csv",
+      "sha256": "f4cbc92b83654fd5db10e28ba59952b2ea9334b97fdd768a68d4ca24615436a8"
+    },
+    {
+      "path": "review_followup/within_rule_membership.csv",
+      "sha256": "e9cbb13723310e410449356ff55706d55a91f296d126affa16b76440f8047a32"
+    },
+    {
+      "path": "review_followup/calibration_folds.csv",
+      "sha256": "b7c4f9eef70dde8daa8c509e415840c9c2dcc18eb80119831a012c3713d44a10"
+    },
+    {
+      "path": "review_followup/results.json",
+      "sha256": "562282b5b4388e6b66d29b5766482a366aa7572a4bccccc99c796dc518009bca"
+    },
+    {
+      "path": "review_followup/report.md",
+      "sha256": "586b5dd14567fc25e340bd5fd529109d807fc80ab390b43b8776b91e072227fd"
+    },
+    {
+      "path": "sparse_descendants.py",
+      "sha256": "93d467efb26777b65fdeb639c54ab37af5569c5e40a8ebbc851e1ae2581ef709"
+    },
+    {
+      "path": "retrain_lexical_sensitivity.py",
+      "sha256": "194a25841744a68286695bc9f671f63f9516be6b8d2d679657a1dac14d2f7d1c"
+    },
+    {
+      "path": "compare_rules.py",
+      "sha256": "db1531affe91716a9332127a9ef11815f579e98e0f2dbcb72dc25dc03664ba1c"
+    },
+    {
+      "path": "assess_genus_ages.py",
+      "sha256": "810ecfe59c73796b140be4a0d0d2dc6b85d0757926a13e1b7ab33b13998d83f5"
+    },
+    {
+      "path": "run_lexical_sensitivity.py",
+      "sha256": "6862e4737e2f7ec96f432ed7fdc27ef89f04d7da53dfb3ab80a4b05d66284959"
+    },
+    {
+      "path": "post_review_checks.py",
+      "sha256": "5f82c8cb24f5af3b075064ebbcecf825cbea7e5782fe2422f1a19941f282f5d6"
+    },
+    {
+      "path": "test_age_validation.py",
+      "sha256": "623832c7675d15abd900ce82637af5c3ec248e1150f45a8474289b1078e1a8ec"
+    },
+    {
+      "path": "tree_resolution.py",
+      "sha256": "53eba012a73acf55763365364fe6b541b3ebc5b0f49996db1c3d1c9a65750529"
+    },
+    {
+      "path": "test_membership_comparison.py",
+      "sha256": "d4f822dfdfb9f3e474f74c3d463620525d3ae1dbea97fae80d1f70a05d111461"
+    },
+    {
+      "path": "profile_lexical.py",
+      "sha256": "5c663fda3d46815918b764f956ee9fe214690c7f896a6e22c4ace52dcc421f21"
+    },
+    {
+      "path": "source_audit/check_screen_exclusion.py",
+      "sha256": "9d093d01e3615fb90a481b4193f0099bc7e0dfbdbc776c380ae7e2e35d7aefd4",
+      "original_source_sha256": "2b557453352d556aeb4b16f7128b3ddb67bfcf48a5478e440ce40d05081240f5"
+    },
+    {
+      "path": "source_audit/dating_sources.json",
+      "sha256": "ef4a1ffdb7081c8e459ef7d4ebd4257ed61e4b98002288dae2f5917eaf164e4d"
+    },
+    {
+      "path": "source_audit/dating_sources.md",
+      "sha256": "7e2bc007c295d94c958852d6793d574771ec4c6842ba9a2653d1e02af432ab2f"
+    },
+    {
+      "path": "source_audit/distribution_changes.json",
+      "sha256": "06d0957f62ba6ba692c4a49a96abd0f9ca9114ba27f7304b1655349c40052bd4"
+    },
+    {
+      "path": "source_audit/licensing_checks.json",
+      "sha256": "d7b1c0017e3fcb81d8e592326f88095f3cb00c4b47af6f5c3e5f3b4116089a83"
+    },
+    {
+      "path": "source_audit/licensing_checks.md",
+      "sha256": "becb3eaa3c2337038479197ec439ba5897a7c55be7322234cfa9c4a92c95d15b"
+    },
+    {
+      "path": "source_audit/naming_references.json",
+      "sha256": "738d81822e15380f44d8f66a836f23a11ad80fead8c9f8935d0342e87ea34a0a"
+    },
+    {
+      "path": "source_audit/naming_references.md",
+      "sha256": "460a239673af2daeec9701e7be63d1b2e77d5475fbe5fa82eecca40b7d11d0fe"
+    },
+    {
+      "path": "source_audit/phlorest_verification.json",
+      "sha256": "f1ce10621cb3d61445a54f89e49898134a835851f14e04c95921827e39ad76b1"
+    },
+    {
+      "path": "source_audit/screen_exclusion_results.json",
+      "sha256": "e5ba07e1d70dfa76930daaee833e97b34f8230313decf468bbd0ac23f3872eb0"
+    }
+  ],
+  "relocation_note": "Only source_audit/check_screen_exclusion.py was adjusted to honor GLOTTOGENERA after relocation; numerical logic is unchanged."
+}

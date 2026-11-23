@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.0 — unreleased
+## 1.4.0 — 2026-11-23
 
 - Preserve the 7,674 reference assignments and 1,190 crown-based genera at δ = 0.81.
 - Add macroareas, ASJP candidate provenance and usable-list eligibility, and precomputed δ = 0.75 genus IDs and names to the language tables.

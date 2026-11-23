@@ -124,7 +124,7 @@ def family_of(nodes, node):
     return node
 
 
-def figure(width=7.2, title_size=9):
+def figure(width=7.2, title_size=9, keyed_labels=False):
     """The four-panel map, as a matplotlib figure ``width`` inches wide (the paper draws it at its printed size)."""
     data = json.loads((WEB / "glottogenera.json").read_text())
     cells = json.loads((WEB / "cells.json").read_text())
@@ -148,7 +148,13 @@ def figure(width=7.2, title_size=9):
     colour = colours(cuts, members)
     frame = box(x0 + 0.5, y0 + 0.5, x1 - 0.5, y1 - 0.5)
 
-    fig, axes = plt.subplots(2, 2, figsize=(width, width * 7.8 / 7.2))
+    labelled = sorted({g for d in DELTAS for g, ls in members[d].items()
+                       if sum(l["id"] in inside for l in ls) >= LABEL_MIN}, key=glottogenera.genus_name)
+    keys = {g: i + 1 for i, g in enumerate(labelled)}
+    legend_rows = (len(labelled) + 1) // 2
+    legend_height = 0.2 + 0.17 * legend_rows if keyed_labels else 0
+    height = width * 7.8 / 7.2 + legend_height
+    fig, axes = plt.subplots(2, 2, figsize=(width, height))
     for ax, d in zip(axes.flat, DELTAS):
         ax.set_facecolor("white")
         ax.grid(False)
@@ -167,7 +173,11 @@ def figure(width=7.2, title_size=9):
             if visible.is_empty:
                 continue
             p = polylabel(max(getattr(visible, "geoms", [visible]), key=lambda q: q.area), 0.01)
-            place_label(ax, glottogenera.genus_name(g), p.x, p.y, placed)
+            if keyed_labels:
+                ax.text(p.x, p.y, str(keys[g]), ha="center", va="center", fontsize=7.5,
+                        zorder=5, color=INK, bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.9))
+            else:
+                place_label(ax, glottogenera.genus_name(g), p.x, p.y, placed)
         ax.scatter([l["lon"] for l in langs], [l["lat"] for l in langs], s=2, color=INK, lw=0, zorder=3)
         ax.set_xticks([])
         ax.set_yticks([])
@@ -177,7 +187,17 @@ def figure(width=7.2, title_size=9):
         label = "δ* = " if d == data["meta"]["delta"] else "δ = "
         n = len(members[d])
         ax.set_title(f"{label}{d:g}: {n} genus" if n == 1 else f"{label}{d:g}: {n} genera", fontsize=title_size)
-    fig.tight_layout()
+    if keyed_labels:
+        # Fixed panel spacing keeps second-row titles clear of the first row.
+        fig.subplots_adjust(left=0.035, right=0.98, top=0.95,
+                            bottom=legend_height / height + 0.025, hspace=0.24, wspace=0.12)
+    else:
+        fig.tight_layout()
+    if keyed_labels:
+        for i, g in enumerate(labelled):
+            col, row = divmod(i, legend_rows)
+            fig.text(0.07 + col * 0.5, (legend_height - 0.12 - row * 0.17) / height,
+                     f"{keys[g]}. {glottogenera.genus_name(g)}", fontsize=7.5, ha="left", va="top", color=INK)
     return fig
 
 

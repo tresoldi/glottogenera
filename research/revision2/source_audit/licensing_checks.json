@@ -1,0 +1,48 @@
+[
+  {
+    "source": "grollemundbantu",
+    "version": "v1.1",
+    "status": "explicit CC BY-NC 4.0 exception retained",
+    "evidence": [
+      {
+        "url": "https://github.com/lexibank/grollemundbantu/blob/v1.1/LICENSE",
+        "git_blob_sha": "9520d77c828244f27483eb107f152f70dd52df7a"
+      },
+      {
+        "url": "https://github.com/lexibank/grollemundbantu/blob/v1.1/metadata.json",
+        "git_blob_sha": "97e34401f7b12ec617d02a640cbd1df4d8a7bb74"
+      }
+    ],
+    "action": "Retain input with upstream licence text and attribution. Mark both pair-level screen exports CC BY-NC 4.0 with full licence text and documented source provenance.",
+    "checked_on": "2026-11-21"
+  },
+  {
+    "source": "kogansemitic",
+    "version": "historical repository ref 3b2dba0514",
+    "status": "redistribution permission not established",
+    "evidence": [
+      {
+        "url": "https://github.com/lingulist/semitic-reconstruction/blob/3b2dba0514/LICENSE",
+        "result": "404 on pinned file retrieval"
+      },
+      {
+        "url": "https://github.com/lingulist/semitic-reconstruction/blob/3b2dba0514/README.md",
+        "result": "404 on pinned file retrieval"
+      },
+      {
+        "url": "https://github.com/lexibank/kogansemitic",
+        "result": "404 on file retrieval",
+        "requested_path": "LICENSE",
+        "ref": "default branch retrieval"
+      },
+      {
+        "url": "https://github.com/lexibank/kogansemitic",
+        "result": "404 on file retrieval",
+        "requested_path": "metadata.json",
+        "ref": "default branch retrieval"
+      }
+    ],
+    "action": "Apply author decision: omit 928-row input and 66 Kogan-derived rows from each pair-level export. Do not automatically fetch or redistribute. A failed retrieval is not a legal determination about the original work.",
+    "checked_on": "2026-11-21"
+  }
+]

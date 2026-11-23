@@ -1,0 +1,908 @@
+{
+  "checked_on": "2026-11-21",
+  "method": "Compare local git blob SHA-1 with GitHub content SHA at the pinned commit; response body restricted to first line.",
+  "files": [
+    {
+      "repository": "atkinson2006",
+      "ref": "48e66855f6e1a099d4261cd5cc864f62e40dbc9e",
+      "file": "summary.trees",
+      "local_git_blob_sha": "f543780a422c43a12e44585b641e37859928e89e",
+      "remote_git_blob_sha": "f543780a422c43a12e44585b641e37859928e89e",
+      "url": "https://github.com/phlorest/atkinson2006/blob/48e66855f6e1a099d4261cd5cc864f62e40dbc9e/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "atkinson2006",
+      "ref": "48e66855f6e1a099d4261cd5cc864f62e40dbc9e",
+      "file": "languages.csv",
+      "local_git_blob_sha": "d5653239605b2ec6598ab2b6abb0a44466b2249a",
+      "remote_git_blob_sha": "d5653239605b2ec6598ab2b6abb0a44466b2249a",
+      "url": "https://github.com/phlorest/atkinson2006/blob/48e66855f6e1a099d4261cd5cc864f62e40dbc9e/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "atkinson2006",
+      "ref": "48e66855f6e1a099d4261cd5cc864f62e40dbc9e",
+      "file": "trees.csv",
+      "local_git_blob_sha": "ab7d409c468249f13017aa0ef0527744625d1e4d",
+      "remote_git_blob_sha": "ab7d409c468249f13017aa0ef0527744625d1e4d",
+      "url": "https://github.com/phlorest/atkinson2006/blob/48e66855f6e1a099d4261cd5cc864f62e40dbc9e/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "birchall_et_al2016",
+      "ref": "898419bf2a32cc4385e2a28ae2f14d717c78e525",
+      "file": "summary.trees",
+      "local_git_blob_sha": "736eeeb9fc1dfb479baf4c24f5926cc3ed9f8b0c",
+      "remote_git_blob_sha": "736eeeb9fc1dfb479baf4c24f5926cc3ed9f8b0c",
+      "url": "https://github.com/phlorest/birchall_et_al2016/blob/898419bf2a32cc4385e2a28ae2f14d717c78e525/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "birchall_et_al2016",
+      "ref": "898419bf2a32cc4385e2a28ae2f14d717c78e525",
+      "file": "languages.csv",
+      "local_git_blob_sha": "e0a5207b6576af88a7c6996d704936553bc0e860",
+      "remote_git_blob_sha": "e0a5207b6576af88a7c6996d704936553bc0e860",
+      "url": "https://github.com/phlorest/birchall_et_al2016/blob/898419bf2a32cc4385e2a28ae2f14d717c78e525/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "birchall_et_al2016",
+      "ref": "898419bf2a32cc4385e2a28ae2f14d717c78e525",
+      "file": "trees.csv",
+      "local_git_blob_sha": "68af6e74ed4a44086918197baab85ae684db1677",
+      "remote_git_blob_sha": "68af6e74ed4a44086918197baab85ae684db1677",
+      "url": "https://github.com/phlorest/birchall_et_al2016/blob/898419bf2a32cc4385e2a28ae2f14d717c78e525/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bouckaert_et_al2012",
+      "ref": "15b290d300bdcf7bfdcd2c7a9a5eca0a7257a76f",
+      "file": "summary.trees",
+      "local_git_blob_sha": "ed1f25e7e173384bc23332e2c7ad6f3348f8b7f7",
+      "remote_git_blob_sha": "ed1f25e7e173384bc23332e2c7ad6f3348f8b7f7",
+      "url": "https://github.com/phlorest/bouckaert_et_al2012/blob/15b290d300bdcf7bfdcd2c7a9a5eca0a7257a76f/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bouckaert_et_al2012",
+      "ref": "15b290d300bdcf7bfdcd2c7a9a5eca0a7257a76f",
+      "file": "languages.csv",
+      "local_git_blob_sha": "6b0406c7fa8babb124dab181c190c10eaa85c229",
+      "remote_git_blob_sha": "6b0406c7fa8babb124dab181c190c10eaa85c229",
+      "url": "https://github.com/phlorest/bouckaert_et_al2012/blob/15b290d300bdcf7bfdcd2c7a9a5eca0a7257a76f/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bouckaert_et_al2012",
+      "ref": "15b290d300bdcf7bfdcd2c7a9a5eca0a7257a76f",
+      "file": "trees.csv",
+      "local_git_blob_sha": "1d30acc02f4a5ad7b1e6fc5fdffe3f438d2a1ebf",
+      "remote_git_blob_sha": "1d30acc02f4a5ad7b1e6fc5fdffe3f438d2a1ebf",
+      "url": "https://github.com/phlorest/bouckaert_et_al2012/blob/15b290d300bdcf7bfdcd2c7a9a5eca0a7257a76f/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bouckaert_et_al2018",
+      "ref": "7bb6b56d4606d71fb504d7f8d6f8e6b348b583ba",
+      "file": "summary.trees",
+      "local_git_blob_sha": "e3c37498ff1b5a1a8bfde3a87daf3d0aa30bf2a8",
+      "remote_git_blob_sha": "e3c37498ff1b5a1a8bfde3a87daf3d0aa30bf2a8",
+      "url": "https://github.com/phlorest/bouckaert_et_al2018/blob/7bb6b56d4606d71fb504d7f8d6f8e6b348b583ba/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bouckaert_et_al2018",
+      "ref": "7bb6b56d4606d71fb504d7f8d6f8e6b348b583ba",
+      "file": "languages.csv",
+      "local_git_blob_sha": "ed96fdf0b18fdab46ff695f65f540b38b9956147",
+      "remote_git_blob_sha": "ed96fdf0b18fdab46ff695f65f540b38b9956147",
+      "url": "https://github.com/phlorest/bouckaert_et_al2018/blob/7bb6b56d4606d71fb504d7f8d6f8e6b348b583ba/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bouckaert_et_al2018",
+      "ref": "7bb6b56d4606d71fb504d7f8d6f8e6b348b583ba",
+      "file": "trees.csv",
+      "local_git_blob_sha": "afa36c3ab66271bb7bb0b67e5c7b6cae825de5d0",
+      "remote_git_blob_sha": "afa36c3ab66271bb7bb0b67e5c7b6cae825de5d0",
+      "url": "https://github.com/phlorest/bouckaert_et_al2018/blob/7bb6b56d4606d71fb504d7f8d6f8e6b348b583ba/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bowern_and_atkinson2012",
+      "ref": "207c7998157cd432a344bbdb5b66912cf66afd22",
+      "file": "summary.trees",
+      "local_git_blob_sha": "a05bd758878b3867dbfea8d81c6c3e7ff6e9397e",
+      "remote_git_blob_sha": "a05bd758878b3867dbfea8d81c6c3e7ff6e9397e",
+      "url": "https://github.com/phlorest/bowern_and_atkinson2012/blob/207c7998157cd432a344bbdb5b66912cf66afd22/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bowern_and_atkinson2012",
+      "ref": "207c7998157cd432a344bbdb5b66912cf66afd22",
+      "file": "languages.csv",
+      "local_git_blob_sha": "cadf791c027c76aa491f64d8968134b1b39f0457",
+      "remote_git_blob_sha": "cadf791c027c76aa491f64d8968134b1b39f0457",
+      "url": "https://github.com/phlorest/bowern_and_atkinson2012/blob/207c7998157cd432a344bbdb5b66912cf66afd22/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "bowern_and_atkinson2012",
+      "ref": "207c7998157cd432a344bbdb5b66912cf66afd22",
+      "file": "trees.csv",
+      "local_git_blob_sha": "054fd61150920c1823b81a1c91adb736772d13cf",
+      "remote_git_blob_sha": "054fd61150920c1823b81a1c91adb736772d13cf",
+      "url": "https://github.com/phlorest/bowern_and_atkinson2012/blob/207c7998157cd432a344bbdb5b66912cf66afd22/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "cathcart_et_al2020",
+      "ref": "74dc3d87ef19993b793ec0ae17770b619b8bda18",
+      "file": "summary.trees",
+      "local_git_blob_sha": "cc2e52b04a5d85a1662a7a43c71270049034d871",
+      "remote_git_blob_sha": "cc2e52b04a5d85a1662a7a43c71270049034d871",
+      "url": "https://github.com/phlorest/cathcart_et_al2020/blob/74dc3d87ef19993b793ec0ae17770b619b8bda18/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "cathcart_et_al2020",
+      "ref": "74dc3d87ef19993b793ec0ae17770b619b8bda18",
+      "file": "languages.csv",
+      "local_git_blob_sha": "8ec14a6c0bd8a7ef9dad4ade6b2b3c16916014a8",
+      "remote_git_blob_sha": "8ec14a6c0bd8a7ef9dad4ade6b2b3c16916014a8",
+      "url": "https://github.com/phlorest/cathcart_et_al2020/blob/74dc3d87ef19993b793ec0ae17770b619b8bda18/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "cathcart_et_al2020",
+      "ref": "74dc3d87ef19993b793ec0ae17770b619b8bda18",
+      "file": "trees.csv",
+      "local_git_blob_sha": "8efe64d678862898f26293583494c4bbdeee7559",
+      "remote_git_blob_sha": "8efe64d678862898f26293583494c4bbdeee7559",
+      "url": "https://github.com/phlorest/cathcart_et_al2020/blob/74dc3d87ef19993b793ec0ae17770b619b8bda18/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "chacon_and_list2015",
+      "ref": "ccecc455788f2ca9186a9ab51ec842af97312a4e",
+      "file": "summary.trees",
+      "local_git_blob_sha": "1d6a9bb7af27a851214ef9e89ca9cd4a0e861810",
+      "remote_git_blob_sha": "1d6a9bb7af27a851214ef9e89ca9cd4a0e861810",
+      "url": "https://github.com/phlorest/chacon_and_list2015/blob/ccecc455788f2ca9186a9ab51ec842af97312a4e/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "chacon_and_list2015",
+      "ref": "ccecc455788f2ca9186a9ab51ec842af97312a4e",
+      "file": "languages.csv",
+      "local_git_blob_sha": "35279030d3868b5e869f82b751ae2e6abef9b152",
+      "remote_git_blob_sha": "35279030d3868b5e869f82b751ae2e6abef9b152",
+      "url": "https://github.com/phlorest/chacon_and_list2015/blob/ccecc455788f2ca9186a9ab51ec842af97312a4e/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "chacon_and_list2015",
+      "ref": "ccecc455788f2ca9186a9ab51ec842af97312a4e",
+      "file": "trees.csv",
+      "local_git_blob_sha": "c33a9a425b16bf4ace1f9ddb29647614fd9d787a",
+      "remote_git_blob_sha": "c33a9a425b16bf4ace1f9ddb29647614fd9d787a",
+      "url": "https://github.com/phlorest/chacon_and_list2015/blob/ccecc455788f2ca9186a9ab51ec842af97312a4e/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "chang_et_al2015",
+      "ref": "9ea5589447a9814c97fb625fd2f4d648b212c381",
+      "file": "summary.trees",
+      "local_git_blob_sha": "b239b0bb41c3d5c6c4f5258b82f19f0d9a3c7937",
+      "remote_git_blob_sha": "b239b0bb41c3d5c6c4f5258b82f19f0d9a3c7937",
+      "url": "https://github.com/phlorest/chang_et_al2015/blob/9ea5589447a9814c97fb625fd2f4d648b212c381/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "chang_et_al2015",
+      "ref": "9ea5589447a9814c97fb625fd2f4d648b212c381",
+      "file": "languages.csv",
+      "local_git_blob_sha": "ccc52a4d82277da93df6b9b19e78167eb7e3934b",
+      "remote_git_blob_sha": "ccc52a4d82277da93df6b9b19e78167eb7e3934b",
+      "url": "https://github.com/phlorest/chang_et_al2015/blob/9ea5589447a9814c97fb625fd2f4d648b212c381/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "chang_et_al2015",
+      "ref": "9ea5589447a9814c97fb625fd2f4d648b212c381",
+      "file": "trees.csv",
+      "local_git_blob_sha": "cb3e2e57b4e97bce7d385d0c296d303898b86de7",
+      "remote_git_blob_sha": "cb3e2e57b4e97bce7d385d0c296d303898b86de7",
+      "url": "https://github.com/phlorest/chang_et_al2015/blob/9ea5589447a9814c97fb625fd2f4d648b212c381/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "defilippo_et_al2012",
+      "ref": "a08056295a7def5935257fe0680f081dc7eb3e80",
+      "file": "summary.trees",
+      "local_git_blob_sha": "de70db868f1e7a91dfb28de46307c5d397b6217c",
+      "remote_git_blob_sha": "de70db868f1e7a91dfb28de46307c5d397b6217c",
+      "url": "https://github.com/phlorest/defilippo_et_al2012/blob/a08056295a7def5935257fe0680f081dc7eb3e80/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "defilippo_et_al2012",
+      "ref": "a08056295a7def5935257fe0680f081dc7eb3e80",
+      "file": "languages.csv",
+      "local_git_blob_sha": "206979b88f79558b945b62c1e101155b207b77b1",
+      "remote_git_blob_sha": "206979b88f79558b945b62c1e101155b207b77b1",
+      "url": "https://github.com/phlorest/defilippo_et_al2012/blob/a08056295a7def5935257fe0680f081dc7eb3e80/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "defilippo_et_al2012",
+      "ref": "a08056295a7def5935257fe0680f081dc7eb3e80",
+      "file": "trees.csv",
+      "local_git_blob_sha": "4f4e063c90baa670582f51bd84a3981e5cbae256",
+      "remote_git_blob_sha": "4f4e063c90baa670582f51bd84a3981e5cbae256",
+      "url": "https://github.com/phlorest/defilippo_et_al2012/blob/a08056295a7def5935257fe0680f081dc7eb3e80/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "dunn_et_al2011",
+      "ref": "798616caf9a9f4f3c63ec18a36c3b331ba7219ac",
+      "file": "summary.trees",
+      "local_git_blob_sha": "af30621063961f09470ca0a99d964984a9f5a2f0",
+      "remote_git_blob_sha": "af30621063961f09470ca0a99d964984a9f5a2f0",
+      "url": "https://github.com/phlorest/dunn_et_al2011/blob/798616caf9a9f4f3c63ec18a36c3b331ba7219ac/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "dunn_et_al2011",
+      "ref": "798616caf9a9f4f3c63ec18a36c3b331ba7219ac",
+      "file": "languages.csv",
+      "local_git_blob_sha": "e8bdbc3f45cf7e0997789c9f3ae154c1a2a4a070",
+      "remote_git_blob_sha": "e8bdbc3f45cf7e0997789c9f3ae154c1a2a4a070",
+      "url": "https://github.com/phlorest/dunn_et_al2011/blob/798616caf9a9f4f3c63ec18a36c3b331ba7219ac/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "dunn_et_al2011",
+      "ref": "798616caf9a9f4f3c63ec18a36c3b331ba7219ac",
+      "file": "trees.csv",
+      "local_git_blob_sha": "6017980a751f60d4fddda1b87c8136cc2bb83b51",
+      "remote_git_blob_sha": "6017980a751f60d4fddda1b87c8136cc2bb83b51",
+      "url": "https://github.com/phlorest/dunn_et_al2011/blob/798616caf9a9f4f3c63ec18a36c3b331ba7219ac/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "gray_et_al2009",
+      "ref": "a2e535f07c05d214fe7d36fe03747f4cfd5f9ca5",
+      "file": "summary.trees",
+      "local_git_blob_sha": "89139751991c9f5753d249baeb9230061db93a4d",
+      "remote_git_blob_sha": "89139751991c9f5753d249baeb9230061db93a4d",
+      "url": "https://github.com/phlorest/gray_et_al2009/blob/a2e535f07c05d214fe7d36fe03747f4cfd5f9ca5/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "gray_et_al2009",
+      "ref": "a2e535f07c05d214fe7d36fe03747f4cfd5f9ca5",
+      "file": "languages.csv",
+      "local_git_blob_sha": "3e48ef314a10d9684af6a47279e7a8df54b45f5a",
+      "remote_git_blob_sha": "3e48ef314a10d9684af6a47279e7a8df54b45f5a",
+      "url": "https://github.com/phlorest/gray_et_al2009/blob/a2e535f07c05d214fe7d36fe03747f4cfd5f9ca5/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "gray_et_al2009",
+      "ref": "a2e535f07c05d214fe7d36fe03747f4cfd5f9ca5",
+      "file": "trees.csv",
+      "local_git_blob_sha": "b4626d14b127b8197fb68c569016f53d033969e3",
+      "remote_git_blob_sha": "b4626d14b127b8197fb68c569016f53d033969e3",
+      "url": "https://github.com/phlorest/gray_et_al2009/blob/a2e535f07c05d214fe7d36fe03747f4cfd5f9ca5/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "greenhill2015",
+      "ref": "e96d0e6eafcfb21f0fa20ab00670794e3004695d",
+      "file": "summary.trees",
+      "local_git_blob_sha": "df1497c026d5d9dfbfda045947508c1586544ff0",
+      "remote_git_blob_sha": "df1497c026d5d9dfbfda045947508c1586544ff0",
+      "url": "https://github.com/phlorest/greenhill2015/blob/e96d0e6eafcfb21f0fa20ab00670794e3004695d/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "greenhill2015",
+      "ref": "e96d0e6eafcfb21f0fa20ab00670794e3004695d",
+      "file": "languages.csv",
+      "local_git_blob_sha": "5996ae194202a0b9d857d3f386c0fb5d2a7478af",
+      "remote_git_blob_sha": "5996ae194202a0b9d857d3f386c0fb5d2a7478af",
+      "url": "https://github.com/phlorest/greenhill2015/blob/e96d0e6eafcfb21f0fa20ab00670794e3004695d/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "greenhill2015",
+      "ref": "e96d0e6eafcfb21f0fa20ab00670794e3004695d",
+      "file": "trees.csv",
+      "local_git_blob_sha": "f26e5ba0fd04b7f4e6ae4b7abcfc5cc29c781dd7",
+      "remote_git_blob_sha": "f26e5ba0fd04b7f4e6ae4b7abcfc5cc29c781dd7",
+      "url": "https://github.com/phlorest/greenhill2015/blob/e96d0e6eafcfb21f0fa20ab00670794e3004695d/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "greenhill_et_al2023",
+      "ref": "7977445209d42fe30faf058529c757840259b4a3",
+      "file": "summary.trees",
+      "local_git_blob_sha": "d36a85e2de576f7ff4b99ed25415da58365b1050",
+      "remote_git_blob_sha": "d36a85e2de576f7ff4b99ed25415da58365b1050",
+      "url": "https://github.com/phlorest/greenhill_et_al2023/blob/7977445209d42fe30faf058529c757840259b4a3/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "greenhill_et_al2023",
+      "ref": "7977445209d42fe30faf058529c757840259b4a3",
+      "file": "languages.csv",
+      "local_git_blob_sha": "d54a6dddafe23fdc2688d0129ef5e12cd17aee4d",
+      "remote_git_blob_sha": "d54a6dddafe23fdc2688d0129ef5e12cd17aee4d",
+      "url": "https://github.com/phlorest/greenhill_et_al2023/blob/7977445209d42fe30faf058529c757840259b4a3/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "greenhill_et_al2023",
+      "ref": "7977445209d42fe30faf058529c757840259b4a3",
+      "file": "trees.csv",
+      "local_git_blob_sha": "8432b7d0bfccedf1eb03667dd67c6b139abdc399",
+      "remote_git_blob_sha": "8432b7d0bfccedf1eb03667dd67c6b139abdc399",
+      "url": "https://github.com/phlorest/greenhill_et_al2023/blob/7977445209d42fe30faf058529c757840259b4a3/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "grollemund_et_al2015",
+      "ref": "ffb6967df8f902544da67f3911ea9be69bff76af",
+      "file": "summary.trees",
+      "local_git_blob_sha": "7596d058f69755cae9d4f25cd63ce578e30a0ee4",
+      "remote_git_blob_sha": "7596d058f69755cae9d4f25cd63ce578e30a0ee4",
+      "url": "https://github.com/phlorest/grollemund_et_al2015/blob/ffb6967df8f902544da67f3911ea9be69bff76af/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "grollemund_et_al2015",
+      "ref": "ffb6967df8f902544da67f3911ea9be69bff76af",
+      "file": "languages.csv",
+      "local_git_blob_sha": "edec8a2302bf4846916511c8f955ccc917fdb3a7",
+      "remote_git_blob_sha": "edec8a2302bf4846916511c8f955ccc917fdb3a7",
+      "url": "https://github.com/phlorest/grollemund_et_al2015/blob/ffb6967df8f902544da67f3911ea9be69bff76af/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "grollemund_et_al2015",
+      "ref": "ffb6967df8f902544da67f3911ea9be69bff76af",
+      "file": "trees.csv",
+      "local_git_blob_sha": "105fb205b44dafa9b986c5f695aef32d9f957b8d",
+      "remote_git_blob_sha": "105fb205b44dafa9b986c5f695aef32d9f957b8d",
+      "url": "https://github.com/phlorest/grollemund_et_al2015/blob/ffb6967df8f902544da67f3911ea9be69bff76af/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "hartmann_and_walkden2024",
+      "ref": "7417d59bc121a7bade2175c498dbdf17625d54e6",
+      "file": "summary.trees",
+      "local_git_blob_sha": "4dfbc08977bd9a599c328cdd80d52f37a5d3d7a3",
+      "remote_git_blob_sha": "4dfbc08977bd9a599c328cdd80d52f37a5d3d7a3",
+      "url": "https://github.com/phlorest/hartmann_and_walkden2024/blob/7417d59bc121a7bade2175c498dbdf17625d54e6/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "hartmann_and_walkden2024",
+      "ref": "7417d59bc121a7bade2175c498dbdf17625d54e6",
+      "file": "languages.csv",
+      "local_git_blob_sha": "38b599d293547b4619824b7108ed912c3823b54c",
+      "remote_git_blob_sha": "38b599d293547b4619824b7108ed912c3823b54c",
+      "url": "https://github.com/phlorest/hartmann_and_walkden2024/blob/7417d59bc121a7bade2175c498dbdf17625d54e6/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "hartmann_and_walkden2024",
+      "ref": "7417d59bc121a7bade2175c498dbdf17625d54e6",
+      "file": "trees.csv",
+      "local_git_blob_sha": "d5783e071aa800f9a871ddb6ca912e8cdc4d2456",
+      "remote_git_blob_sha": "d5783e071aa800f9a871ddb6ca912e8cdc4d2456",
+      "url": "https://github.com/phlorest/hartmann_and_walkden2024/blob/7417d59bc121a7bade2175c498dbdf17625d54e6/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "holden_et_al2005",
+      "ref": "9efc74fe295b3aab2e3e8e68e2f8c463c3e83ece",
+      "file": "summary.trees",
+      "local_git_blob_sha": "5e1052bd46e11941c0972ef8f4d6c5f90dfc70ff",
+      "remote_git_blob_sha": "5e1052bd46e11941c0972ef8f4d6c5f90dfc70ff",
+      "url": "https://github.com/phlorest/holden_et_al2005/blob/9efc74fe295b3aab2e3e8e68e2f8c463c3e83ece/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "holden_et_al2005",
+      "ref": "9efc74fe295b3aab2e3e8e68e2f8c463c3e83ece",
+      "file": "languages.csv",
+      "local_git_blob_sha": "24199a55af1c8ee48834280fbae1b416ef0369f3",
+      "remote_git_blob_sha": "24199a55af1c8ee48834280fbae1b416ef0369f3",
+      "url": "https://github.com/phlorest/holden_et_al2005/blob/9efc74fe295b3aab2e3e8e68e2f8c463c3e83ece/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "holden_et_al2005",
+      "ref": "9efc74fe295b3aab2e3e8e68e2f8c463c3e83ece",
+      "file": "trees.csv",
+      "local_git_blob_sha": "58a0ac85775d84af540074720982d4208ac154a2",
+      "remote_git_blob_sha": "58a0ac85775d84af540074720982d4208ac154a2",
+      "url": "https://github.com/phlorest/holden_et_al2005/blob/9efc74fe295b3aab2e3e8e68e2f8c463c3e83ece/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "honkola_et_al2013",
+      "ref": "427b440fd97ae1b554a522e37ec9670d4c15ea4a",
+      "file": "summary.trees",
+      "local_git_blob_sha": "a8e2a4df9b8680cb823fb66e069ab092eceaabbe",
+      "remote_git_blob_sha": "a8e2a4df9b8680cb823fb66e069ab092eceaabbe",
+      "url": "https://github.com/phlorest/honkola_et_al2013/blob/427b440fd97ae1b554a522e37ec9670d4c15ea4a/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "honkola_et_al2013",
+      "ref": "427b440fd97ae1b554a522e37ec9670d4c15ea4a",
+      "file": "languages.csv",
+      "local_git_blob_sha": "2e93c77b59a03f0037925adec1173bf0df2e7166",
+      "remote_git_blob_sha": "2e93c77b59a03f0037925adec1173bf0df2e7166",
+      "url": "https://github.com/phlorest/honkola_et_al2013/blob/427b440fd97ae1b554a522e37ec9670d4c15ea4a/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "honkola_et_al2013",
+      "ref": "427b440fd97ae1b554a522e37ec9670d4c15ea4a",
+      "file": "trees.csv",
+      "local_git_blob_sha": "13b80402f50e23784c25cf12637779388da38103",
+      "remote_git_blob_sha": "13b80402f50e23784c25cf12637779388da38103",
+      "url": "https://github.com/phlorest/honkola_et_al2013/blob/427b440fd97ae1b554a522e37ec9670d4c15ea4a/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "hruschka_et_al2015",
+      "ref": "3f116b6bbf8bb9073eeb5bf3e66b208c67425415",
+      "file": "summary.trees",
+      "local_git_blob_sha": "7f68820dbec5c11d4047ff8040806e6385f45bcf",
+      "remote_git_blob_sha": "7f68820dbec5c11d4047ff8040806e6385f45bcf",
+      "url": "https://github.com/phlorest/hruschka_et_al2015/blob/3f116b6bbf8bb9073eeb5bf3e66b208c67425415/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "hruschka_et_al2015",
+      "ref": "3f116b6bbf8bb9073eeb5bf3e66b208c67425415",
+      "file": "languages.csv",
+      "local_git_blob_sha": "4d05bb6cd58f9a67e56a0761213eccff42832214",
+      "remote_git_blob_sha": "4d05bb6cd58f9a67e56a0761213eccff42832214",
+      "url": "https://github.com/phlorest/hruschka_et_al2015/blob/3f116b6bbf8bb9073eeb5bf3e66b208c67425415/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "hruschka_et_al2015",
+      "ref": "3f116b6bbf8bb9073eeb5bf3e66b208c67425415",
+      "file": "trees.csv",
+      "local_git_blob_sha": "6dafa8065572cf70ef85d6e72690efc0791d1b0c",
+      "remote_git_blob_sha": "6dafa8065572cf70ef85d6e72690efc0791d1b0c",
+      "url": "https://github.com/phlorest/hruschka_et_al2015/blob/3f116b6bbf8bb9073eeb5bf3e66b208c67425415/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "kitchen_et_al2009",
+      "ref": "f2e83c0ca657f4137bebe0ea4d0368a9065cad76",
+      "file": "summary.trees",
+      "local_git_blob_sha": "a160860a0ca2bf0fe83b1aff1e0307367e2dfde8",
+      "remote_git_blob_sha": "a160860a0ca2bf0fe83b1aff1e0307367e2dfde8",
+      "url": "https://github.com/phlorest/kitchen_et_al2009/blob/f2e83c0ca657f4137bebe0ea4d0368a9065cad76/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "kitchen_et_al2009",
+      "ref": "f2e83c0ca657f4137bebe0ea4d0368a9065cad76",
+      "file": "languages.csv",
+      "local_git_blob_sha": "65d1d34c44a23ef3655762aaed054423a6d3ad32",
+      "remote_git_blob_sha": "65d1d34c44a23ef3655762aaed054423a6d3ad32",
+      "url": "https://github.com/phlorest/kitchen_et_al2009/blob/f2e83c0ca657f4137bebe0ea4d0368a9065cad76/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "kitchen_et_al2009",
+      "ref": "f2e83c0ca657f4137bebe0ea4d0368a9065cad76",
+      "file": "trees.csv",
+      "local_git_blob_sha": "f460f33949bd163a6371d47f4c74f6716cc49a27",
+      "remote_git_blob_sha": "f460f33949bd163a6371d47f4c74f6716cc49a27",
+      "url": "https://github.com/phlorest/kitchen_et_al2009/blob/f2e83c0ca657f4137bebe0ea4d0368a9065cad76/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "kolipakam_et_al2018",
+      "ref": "b1655d0f950ad34032e6d36ad56da87e67bcd1fd",
+      "file": "summary.trees",
+      "local_git_blob_sha": "5b0b535322fa013bd83e0ed059607ffb937c5fa5",
+      "remote_git_blob_sha": "5b0b535322fa013bd83e0ed059607ffb937c5fa5",
+      "url": "https://github.com/phlorest/kolipakam_et_al2018/blob/b1655d0f950ad34032e6d36ad56da87e67bcd1fd/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "kolipakam_et_al2018",
+      "ref": "b1655d0f950ad34032e6d36ad56da87e67bcd1fd",
+      "file": "languages.csv",
+      "local_git_blob_sha": "7ad2383c862eac96d36bfffec47c996209329fe4",
+      "remote_git_blob_sha": "7ad2383c862eac96d36bfffec47c996209329fe4",
+      "url": "https://github.com/phlorest/kolipakam_et_al2018/blob/b1655d0f950ad34032e6d36ad56da87e67bcd1fd/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "kolipakam_et_al2018",
+      "ref": "b1655d0f950ad34032e6d36ad56da87e67bcd1fd",
+      "file": "trees.csv",
+      "local_git_blob_sha": "5032ca8f76e5d303208687c1b196c2144bae79cc",
+      "remote_git_blob_sha": "5032ca8f76e5d303208687c1b196c2144bae79cc",
+      "url": "https://github.com/phlorest/kolipakam_et_al2018/blob/b1655d0f950ad34032e6d36ad56da87e67bcd1fd/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee2015",
+      "ref": "06c0bb11595c251fee451c3efe9cc169949b358f",
+      "file": "summary.trees",
+      "local_git_blob_sha": "10ff7c26df8dc255efb7727b0325075d1483e077",
+      "remote_git_blob_sha": "10ff7c26df8dc255efb7727b0325075d1483e077",
+      "url": "https://github.com/phlorest/lee2015/blob/06c0bb11595c251fee451c3efe9cc169949b358f/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee2015",
+      "ref": "06c0bb11595c251fee451c3efe9cc169949b358f",
+      "file": "languages.csv",
+      "local_git_blob_sha": "722d7489815b5069347a0e116c3735da4093a1f7",
+      "remote_git_blob_sha": "722d7489815b5069347a0e116c3735da4093a1f7",
+      "url": "https://github.com/phlorest/lee2015/blob/06c0bb11595c251fee451c3efe9cc169949b358f/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee2015",
+      "ref": "06c0bb11595c251fee451c3efe9cc169949b358f",
+      "file": "trees.csv",
+      "local_git_blob_sha": "60a9dd3cefe2e7dc1fe23239123f394d5590c6a0",
+      "remote_git_blob_sha": "60a9dd3cefe2e7dc1fe23239123f394d5590c6a0",
+      "url": "https://github.com/phlorest/lee2015/blob/06c0bb11595c251fee451c3efe9cc169949b358f/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee_and_hasegawa2011",
+      "ref": "6c6e130500503425b2a2fb920fafb98e3967f293",
+      "file": "summary.trees",
+      "local_git_blob_sha": "f472b2b72b72d9e2c8ba19f2d7f9268976f324c5",
+      "remote_git_blob_sha": "f472b2b72b72d9e2c8ba19f2d7f9268976f324c5",
+      "url": "https://github.com/phlorest/lee_and_hasegawa2011/blob/6c6e130500503425b2a2fb920fafb98e3967f293/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee_and_hasegawa2011",
+      "ref": "6c6e130500503425b2a2fb920fafb98e3967f293",
+      "file": "languages.csv",
+      "local_git_blob_sha": "0bcd151790fdf3c503e48b326edc9baee0ab2d4a",
+      "remote_git_blob_sha": "0bcd151790fdf3c503e48b326edc9baee0ab2d4a",
+      "url": "https://github.com/phlorest/lee_and_hasegawa2011/blob/6c6e130500503425b2a2fb920fafb98e3967f293/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee_and_hasegawa2011",
+      "ref": "6c6e130500503425b2a2fb920fafb98e3967f293",
+      "file": "trees.csv",
+      "local_git_blob_sha": "a8008b9e59af2662af71a8cff2a90b7f07d6fbbc",
+      "remote_git_blob_sha": "a8008b9e59af2662af71a8cff2a90b7f07d6fbbc",
+      "url": "https://github.com/phlorest/lee_and_hasegawa2011/blob/6c6e130500503425b2a2fb920fafb98e3967f293/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee_and_hasegawa2013",
+      "ref": "43490bafbd542fcfeb90d1fd8eccdb6709f7a875",
+      "file": "summary.trees",
+      "local_git_blob_sha": "a8771cffd6deb9ea6b5374c9c39c87c1fd6e87da",
+      "remote_git_blob_sha": "a8771cffd6deb9ea6b5374c9c39c87c1fd6e87da",
+      "url": "https://github.com/phlorest/lee_and_hasegawa2013/blob/43490bafbd542fcfeb90d1fd8eccdb6709f7a875/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee_and_hasegawa2013",
+      "ref": "43490bafbd542fcfeb90d1fd8eccdb6709f7a875",
+      "file": "languages.csv",
+      "local_git_blob_sha": "a391cfe94b18577b1822dac3c101b1487219f8c0",
+      "remote_git_blob_sha": "a391cfe94b18577b1822dac3c101b1487219f8c0",
+      "url": "https://github.com/phlorest/lee_and_hasegawa2013/blob/43490bafbd542fcfeb90d1fd8eccdb6709f7a875/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "lee_and_hasegawa2013",
+      "ref": "43490bafbd542fcfeb90d1fd8eccdb6709f7a875",
+      "file": "trees.csv",
+      "local_git_blob_sha": "e848456186fa38b950216e4acb705c7d6796a819",
+      "remote_git_blob_sha": "e848456186fa38b950216e4acb705c7d6796a819",
+      "url": "https://github.com/phlorest/lee_and_hasegawa2013/blob/43490bafbd542fcfeb90d1fd8eccdb6709f7a875/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "michael_et_al2015",
+      "ref": "cfa9771ec5d81404bbf0df0497751faa16200e86",
+      "file": "summary.trees",
+      "local_git_blob_sha": "300838196ba95f4d323c9b3905bb99c15d640796",
+      "remote_git_blob_sha": "300838196ba95f4d323c9b3905bb99c15d640796",
+      "url": "https://github.com/phlorest/michael_et_al2015/blob/cfa9771ec5d81404bbf0df0497751faa16200e86/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "michael_et_al2015",
+      "ref": "cfa9771ec5d81404bbf0df0497751faa16200e86",
+      "file": "languages.csv",
+      "local_git_blob_sha": "d809e7636e7a667a317d4c8bf01da68e4874129a",
+      "remote_git_blob_sha": "d809e7636e7a667a317d4c8bf01da68e4874129a",
+      "url": "https://github.com/phlorest/michael_et_al2015/blob/cfa9771ec5d81404bbf0df0497751faa16200e86/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "michael_et_al2015",
+      "ref": "cfa9771ec5d81404bbf0df0497751faa16200e86",
+      "file": "trees.csv",
+      "local_git_blob_sha": "b46dff02f085595784ff63e1d79f04df6a7a3121",
+      "remote_git_blob_sha": "b46dff02f085595784ff63e1d79f04df6a7a3121",
+      "url": "https://github.com/phlorest/michael_et_al2015/blob/cfa9771ec5d81404bbf0df0497751faa16200e86/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "rexova_et_al2006",
+      "ref": "9abb52fd49a571f854e7ba2cbae86657bfa87716",
+      "file": "summary.trees",
+      "local_git_blob_sha": "87c754ca85590518a6438de9d43f6c8f10928f97",
+      "remote_git_blob_sha": "87c754ca85590518a6438de9d43f6c8f10928f97",
+      "url": "https://github.com/phlorest/rexova_et_al2006/blob/9abb52fd49a571f854e7ba2cbae86657bfa87716/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "rexova_et_al2006",
+      "ref": "9abb52fd49a571f854e7ba2cbae86657bfa87716",
+      "file": "languages.csv",
+      "local_git_blob_sha": "a5f3bc43086c4ff63489b12cb3eaf3e5c07cea29",
+      "remote_git_blob_sha": "a5f3bc43086c4ff63489b12cb3eaf3e5c07cea29",
+      "url": "https://github.com/phlorest/rexova_et_al2006/blob/9abb52fd49a571f854e7ba2cbae86657bfa87716/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "rexova_et_al2006",
+      "ref": "9abb52fd49a571f854e7ba2cbae86657bfa87716",
+      "file": "trees.csv",
+      "local_git_blob_sha": "f0178856ef0bdd92b2089df215252e3560be8768",
+      "remote_git_blob_sha": "f0178856ef0bdd92b2089df215252e3560be8768",
+      "url": "https://github.com/phlorest/rexova_et_al2006/blob/9abb52fd49a571f854e7ba2cbae86657bfa87716/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "robinson_and_holton2012",
+      "ref": "9b5a72a3ffc783d42949063515d301c388f6d335",
+      "file": "summary.trees",
+      "local_git_blob_sha": "83bd0a4d5ab70cd6f7ac2df648481438e586dee2",
+      "remote_git_blob_sha": "83bd0a4d5ab70cd6f7ac2df648481438e586dee2",
+      "url": "https://github.com/phlorest/robinson_and_holton2012/blob/9b5a72a3ffc783d42949063515d301c388f6d335/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "robinson_and_holton2012",
+      "ref": "9b5a72a3ffc783d42949063515d301c388f6d335",
+      "file": "languages.csv",
+      "local_git_blob_sha": "3f69ae58133d1645c99c3073cd12fc85984dd38e",
+      "remote_git_blob_sha": "3f69ae58133d1645c99c3073cd12fc85984dd38e",
+      "url": "https://github.com/phlorest/robinson_and_holton2012/blob/9b5a72a3ffc783d42949063515d301c388f6d335/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "robinson_and_holton2012",
+      "ref": "9b5a72a3ffc783d42949063515d301c388f6d335",
+      "file": "trees.csv",
+      "local_git_blob_sha": "c8acdfa5b0930cb98517f8cd19c83f954f4664fb",
+      "remote_git_blob_sha": "c8acdfa5b0930cb98517f8cd19c83f954f4664fb",
+      "url": "https://github.com/phlorest/robinson_and_holton2012/blob/9b5a72a3ffc783d42949063515d301c388f6d335/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "sagart_et_al2019",
+      "ref": "45ac4565c775de9829c4c9c2f4134040fd40523e",
+      "file": "summary.trees",
+      "local_git_blob_sha": "af23bbc9b52e63ad64e1bed15516a6167aa1ef51",
+      "remote_git_blob_sha": "af23bbc9b52e63ad64e1bed15516a6167aa1ef51",
+      "url": "https://github.com/phlorest/sagart_et_al2019/blob/45ac4565c775de9829c4c9c2f4134040fd40523e/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "sagart_et_al2019",
+      "ref": "45ac4565c775de9829c4c9c2f4134040fd40523e",
+      "file": "languages.csv",
+      "local_git_blob_sha": "8cfe6201bf8f6c1093afcab1ab264b990c8e845b",
+      "remote_git_blob_sha": "8cfe6201bf8f6c1093afcab1ab264b990c8e845b",
+      "url": "https://github.com/phlorest/sagart_et_al2019/blob/45ac4565c775de9829c4c9c2f4134040fd40523e/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "sagart_et_al2019",
+      "ref": "45ac4565c775de9829c4c9c2f4134040fd40523e",
+      "file": "trees.csv",
+      "local_git_blob_sha": "1542f55977b96b3a068d260d5cdddc3d70cc99ac",
+      "remote_git_blob_sha": "1542f55977b96b3a068d260d5cdddc3d70cc99ac",
+      "url": "https://github.com/phlorest/sagart_et_al2019/blob/45ac4565c775de9829c4c9c2f4134040fd40523e/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "sicoli_and_holton2014",
+      "ref": "b7c25c293ee9b6f9004fea47f37955990360ac37",
+      "file": "summary.trees",
+      "local_git_blob_sha": "9c38bd4f7a33d90d28c446caca80833a000007aa",
+      "remote_git_blob_sha": "9c38bd4f7a33d90d28c446caca80833a000007aa",
+      "url": "https://github.com/phlorest/sicoli_and_holton2014/blob/b7c25c293ee9b6f9004fea47f37955990360ac37/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "sicoli_and_holton2014",
+      "ref": "b7c25c293ee9b6f9004fea47f37955990360ac37",
+      "file": "languages.csv",
+      "local_git_blob_sha": "0b6426c80bd56baa762995d70fc0231aff79a4dd",
+      "remote_git_blob_sha": "0b6426c80bd56baa762995d70fc0231aff79a4dd",
+      "url": "https://github.com/phlorest/sicoli_and_holton2014/blob/b7c25c293ee9b6f9004fea47f37955990360ac37/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "sicoli_and_holton2014",
+      "ref": "b7c25c293ee9b6f9004fea47f37955990360ac37",
+      "file": "trees.csv",
+      "local_git_blob_sha": "613639588c9161fda72c31453c6946c725a9408e",
+      "remote_git_blob_sha": "613639588c9161fda72c31453c6946c725a9408e",
+      "url": "https://github.com/phlorest/sicoli_and_holton2014/blob/b7c25c293ee9b6f9004fea47f37955990360ac37/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "walker_and_ribeiro2011",
+      "ref": "f617940cb6b63f275d60d6a0e2ad039676e5e536",
+      "file": "summary.trees",
+      "local_git_blob_sha": "1250e36c7701bf6cc452fa3e910171d1837c2690",
+      "remote_git_blob_sha": "1250e36c7701bf6cc452fa3e910171d1837c2690",
+      "url": "https://github.com/phlorest/walker_and_ribeiro2011/blob/f617940cb6b63f275d60d6a0e2ad039676e5e536/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "walker_and_ribeiro2011",
+      "ref": "f617940cb6b63f275d60d6a0e2ad039676e5e536",
+      "file": "languages.csv",
+      "local_git_blob_sha": "a9daedb6aa1425c0bc9ea8012aabde2f2b72367e",
+      "remote_git_blob_sha": "a9daedb6aa1425c0bc9ea8012aabde2f2b72367e",
+      "url": "https://github.com/phlorest/walker_and_ribeiro2011/blob/f617940cb6b63f275d60d6a0e2ad039676e5e536/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "walker_and_ribeiro2011",
+      "ref": "f617940cb6b63f275d60d6a0e2ad039676e5e536",
+      "file": "trees.csv",
+      "local_git_blob_sha": "7f63f5aff02e610c954f0ba5926cf3f60e01009c",
+      "remote_git_blob_sha": "7f63f5aff02e610c954f0ba5926cf3f60e01009c",
+      "url": "https://github.com/phlorest/walker_and_ribeiro2011/blob/f617940cb6b63f275d60d6a0e2ad039676e5e536/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "zhang_et_al2019",
+      "ref": "5b45b6c4ffd0597b34584ad0f0f9eb6c0bb64120",
+      "file": "summary.trees",
+      "local_git_blob_sha": "fcdce9e28254f88170866be3be8c3ab7f3e9ce07",
+      "remote_git_blob_sha": "fcdce9e28254f88170866be3be8c3ab7f3e9ce07",
+      "url": "https://github.com/phlorest/zhang_et_al2019/blob/5b45b6c4ffd0597b34584ad0f0f9eb6c0bb64120/cldf/summary.trees",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "zhang_et_al2019",
+      "ref": "5b45b6c4ffd0597b34584ad0f0f9eb6c0bb64120",
+      "file": "languages.csv",
+      "local_git_blob_sha": "59d00017bd3d6a70599b682d155f9209af765f64",
+      "remote_git_blob_sha": "59d00017bd3d6a70599b682d155f9209af765f64",
+      "url": "https://github.com/phlorest/zhang_et_al2019/blob/5b45b6c4ffd0597b34584ad0f0f9eb6c0bb64120/cldf/languages.csv",
+      "verified": true,
+      "error": null
+    },
+    {
+      "repository": "zhang_et_al2019",
+      "ref": "5b45b6c4ffd0597b34584ad0f0f9eb6c0bb64120",
+      "file": "trees.csv",
+      "local_git_blob_sha": "4a76bcfb5f4b96b88479c25d895a6f237dddf445",
+      "remote_git_blob_sha": "4a76bcfb5f4b96b88479c25d895a6f237dddf445",
+      "url": "https://github.com/phlorest/zhang_et_al2019/blob/5b45b6c4ffd0597b34584ad0f0f9eb6c0bb64120/cldf/trees.csv",
+      "verified": true,
+      "error": null
+    }
+  ],
+  "total": 90,
+  "verified": 90
+}

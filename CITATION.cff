@@ -5,8 +5,8 @@ message: >-
 type: dataset
 title: "glottogenera: genera defined by a divergence threshold on a language tree, with a release for Glottolog 5.3"
 version: 1.4.0
-# the DOI of all versions, which resolves to the latest; Zenodo gives each version its own
-doi: 10.5281/zenodo.23979574
+doi: 10.5281/zenodo.24476261
+date-released: 2026-11-23
 license: CC-BY-4.0
 url: "https://glottogenera.tresoldi.org"
 repository-code: "https://github.com/tresoldi/glottogenera"

@@ -1,0 +1,7 @@
+condition,fraction_of_eligible_node_ids,seed,node_ids_removed,distinct_nontrivial_clades_lost
+contract_10_20261120,0.1,20261120,440,439
+contract_10_20261121,0.1,20261121,440,438
+contract_10_20261122,0.1,20261122,440,440
+contract_25_20261120,0.25,20261120,1099,1098
+contract_25_20261121,0.25,20261121,1099,1097
+contract_25_20261122,0.25,20261122,1099,1098

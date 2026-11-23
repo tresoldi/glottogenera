@@ -1,0 +1,78 @@
+{
+  "input_inventory_seconds": 4.6049063159152865,
+  "loan_inventory": {
+    "clean_flagged_core_forms_in_scope_all_doculects": 2169,
+    "affected_doculects": 822,
+    "affected_languages": 547
+  },
+  "language_coverage_conditions": [
+    {
+      "retain_flagged_loans": false,
+      "minimum_language_concepts": 15,
+      "languages": 5893,
+      "new_languages": 102,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 0
+    },
+    {
+      "retain_flagged_loans": false,
+      "minimum_language_concepts": 20,
+      "languages": 5791,
+      "new_languages": 0,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 0
+    },
+    {
+      "retain_flagged_loans": false,
+      "minimum_language_concepts": 25,
+      "languages": 5592,
+      "new_languages": 0,
+      "lost_languages": 199,
+      "changed_doculects_on_common_languages": 0
+    },
+    {
+      "retain_flagged_loans": true,
+      "minimum_language_concepts": 15,
+      "languages": 5893,
+      "new_languages": 102,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 69
+    },
+    {
+      "retain_flagged_loans": true,
+      "minimum_language_concepts": 20,
+      "languages": 5791,
+      "new_languages": 0,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 69
+    },
+    {
+      "retain_flagged_loans": true,
+      "minimum_language_concepts": 25,
+      "languages": 5595,
+      "new_languages": 0,
+      "lost_languages": 196,
+      "changed_doculects_on_common_languages": 69
+    }
+  ],
+  "baseline_languages": 5791,
+  "training_seconds": 24.12867788458243,
+  "training_metadata": {
+    "candidate_pairs": 960399,
+    "probable_cognates": 82855,
+    "symbols": 41
+  },
+  "pair_selection_seconds": 0.23011131258681417,
+  "candidate_unique_pairs": 65528,
+  "sample_pairs": 200,
+  "sample_defined_pairs": 195,
+  "sample_pair_scoring_seconds": 0.3338904920965433,
+  "rough_full_pair_seconds": 109.39588083051144,
+  "peak_rss_kib": 667984,
+  "input_sha256": {
+    "data/sources/asjp_languages.csv": "8eadd3a4b005d6125222165c699ebf332bddd51d0829d50383ca26ad4462aae3",
+    "data/sources/asjp_forms.csv": "4ee30b771a2cba59e7e904587f7f60dc3d823824a7b9aae9dd6f73a960139321",
+    "src/glottogenera/pmi.py": "27af2b218b1448425e9f8feef3d595dca272dc48934e8566a3bae3e6f0239ebd"
+  },
+  "caution": "Pair timing is an extrapolation from 200 sampled pairs, not a complete pipeline runtime. No sensitivity partition is computed in this profile."
+}

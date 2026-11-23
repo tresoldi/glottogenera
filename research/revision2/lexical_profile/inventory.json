@@ -1,0 +1,59 @@
+{
+  "input_inventory_seconds": 4.6049063159152865,
+  "loan_inventory": {
+    "clean_flagged_core_forms_in_scope_all_doculects": 2169,
+    "affected_doculects": 822,
+    "affected_languages": 547
+  },
+  "language_coverage_conditions": [
+    {
+      "retain_flagged_loans": false,
+      "minimum_language_concepts": 15,
+      "languages": 5893,
+      "new_languages": 102,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 0
+    },
+    {
+      "retain_flagged_loans": false,
+      "minimum_language_concepts": 20,
+      "languages": 5791,
+      "new_languages": 0,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 0
+    },
+    {
+      "retain_flagged_loans": false,
+      "minimum_language_concepts": 25,
+      "languages": 5592,
+      "new_languages": 0,
+      "lost_languages": 199,
+      "changed_doculects_on_common_languages": 0
+    },
+    {
+      "retain_flagged_loans": true,
+      "minimum_language_concepts": 15,
+      "languages": 5893,
+      "new_languages": 102,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 69
+    },
+    {
+      "retain_flagged_loans": true,
+      "minimum_language_concepts": 20,
+      "languages": 5791,
+      "new_languages": 0,
+      "lost_languages": 0,
+      "changed_doculects_on_common_languages": 69
+    },
+    {
+      "retain_flagged_loans": true,
+      "minimum_language_concepts": 25,
+      "languages": 5595,
+      "new_languages": 0,
+      "lost_languages": 196,
+      "changed_doculects_on_common_languages": 69
+    }
+  ],
+  "baseline_languages": 5791
+}

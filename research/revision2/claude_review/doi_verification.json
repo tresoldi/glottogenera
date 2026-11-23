@@ -1,0 +1,50 @@
+{
+  "checked_on": "2026-11-23",
+  "records": [
+    {
+      "requested_doi": "10.1353/lan.0.0276",
+      "registered_doi": "10.1353/lan.0.0276",
+      "title": [
+        "A recent northern origin for the Uto-Aztecan family"
+      ],
+      "type": "journal-article",
+      "relation": {},
+      "source": "https://api.crossref.org/works/10.1353/lan.0.0276",
+      "sha256_response": "d34bc7221822fcc27164ddcde0f3b537d6d831f94ab89db59e6075d0d5cfa743"
+    },
+    {
+      "requested_doi": "10.1353/lan.2023.0006",
+      "registered_doi": "10.1353/lan.2023.0006",
+      "title": [
+        "A Recent Northern Origin for the Uto-Aztecan Family"
+      ],
+      "type": "journal-article",
+      "relation": {},
+      "source": "https://api.crossref.org/works/10.1353/lan.2023.0006",
+      "sha256_response": "b5fd14c24b41edf1d8c5586b4b3566efbe5182490fcf5aad7bb9cc88c33f53d2"
+    },
+    {
+      "requested_doi": "10.1353/lan.2023.0011",
+      "registered_doi": "10.1353/lan.2023.0011",
+      "title": [
+        "Greenhill et al. supplementary material 1"
+      ],
+      "type": "component",
+      "relation": {
+        "is-component-of": [
+          {
+            "id-type": "doi",
+            "id": "10.1353/lan.2023.0006",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1353/lan.2023.0011",
+      "sha256_response": "5f09b18ee5f3c915f33c3949fcb662e45995e6e1a5a1caa5450eac7a5794bf6c"
+    }
+  ],
+  "publisher_article_doi": "10.1353/lan.2023.0006",
+  "publisher_supplement_doi": "10.1353/lan.2023.0011",
+  "publisher_url": "https://www.cambridge.org/core/journals/language/article/abs/recent-northern-origin-for-the-utoaztecan-family/552EDC19AF31DFE69C3F621D25C036DF",
+  "decision": "Reject L5: retain the manuscript DOI 10.1353/lan.0.0276, which is registered for the article. Correct the earlier source audit; .0011 is the supplement, not the article."
+}

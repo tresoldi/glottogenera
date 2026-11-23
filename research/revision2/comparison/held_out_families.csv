@@ -1,0 +1,393 @@
+rule,criterion,family_id,family,languages,delta,ari
+own,equal_family,afro1255,Afro-Asiatic,112,0.81,0.7634381596439408
+own,equal_family,algi1248,Algic,30,0.808,0.7730829420970265
+own,equal_family,araw1281,Arawakan,27,0.81,0.7461121157323689
+own,equal_family,atha1245,Athabaskan-Eyak-Tlingit,23,0.81,1.0
+own,equal_family,atla1278,Atlantic-Congo,297,0.81,0.38433010697298237
+own,equal_family,aust1305,Austroasiatic,43,0.81,1.0
+own,equal_family,aust1307,Austronesian,308,0.81,0.1451181609544302
+own,equal_family,cent2225,Central Sudanic,23,0.81,0.8933389544688027
+own,equal_family,chib1249,Chibchan,16,0.81,0.55
+own,equal_family,chuk1271,Chukotko-Kamchatkan,5,0.81,1.0
+own,equal_family,drav1251,Dravidian,19,0.81,0.0
+own,equal_family,eski1264,Eskimo-Aleut,10,0.81,1.0
+own,equal_family,gong1255,Ta-Ne-Omotic,10,0.81,0.0
+own,equal_family,guai1249,Guaicuruan,5,0.81,0.4444444444444444
+own,equal_family,gunw1250,Gunwinyguan,9,0.81,-0.043478260869565216
+own,equal_family,indo1319,Indo-European,128,0.81,0.9853566464102612
+own,equal_family,iroq1247,Iroquoian,8,0.81,1.0
+own,equal_family,mand1469,Mande,26,0.809,1.0
+own,equal_family,mang1423,Mangarrayi-Maran,4,0.81,0.0
+own,equal_family,mani1293,Maningrida,4,0.81,1.0
+own,equal_family,mirn1241,Mirndi,3,0.81,1.0
+own,equal_family,nakh1245,Nakh-Daghestanian,28,0.81,0.9395335444860351
+own,equal_family,nucl1708,Nuclear Torricelli,12,0.81,0.22535211267605634
+own,equal_family,nucl1709,Nuclear Trans New Guinea,66,0.81,0.4020227560050569
+own,equal_family,nucl1710,Nuclear-Macro-Je,13,0.81,0.6309148264984227
+own,equal_family,otom1299,Otomanguean,51,0.81,0.8365384615384616
+own,equal_family,pama1250,Pama-Nyungan,104,0.81,0.2048010269111883
+own,equal_family,pano1259,Pano-Tacanan,15,0.81,1.0
+own,equal_family,ramu1234,Ramu,5,0.814,1.0
+own,equal_family,saha1256,Saharan,3,0.81,1.0
+own,equal_family,sali1255,Salishan,19,0.813,1.0
+own,equal_family,sali1297,Saliban,2,0.81,0.0
+own,equal_family,sepi1257,Sepik,11,0.81,0.6994535519125683
+own,equal_family,sino1245,Sino-Tibetan,117,0.81,0.8087000271574577
+own,equal_family,siou1252,Siouan,13,0.81,0.141321044546851
+own,equal_family,skoo1245,Sko,6,0.81,1.0
+own,equal_family,sout2772,Southern Daly,2,0.817,1.0
+own,equal_family,sout3418,South Bird's Head,2,0.81,1.0
+own,equal_family,suki1244,Suki-Gogodala,2,0.81,1.0
+own,equal_family,taik1256,Tai-Kadai,17,0.81,0.7769028871391076
+own,equal_family,timo1261,Timor-Alor-Pantar,7,0.808,0.18181818181818182
+own,equal_family,toro1256,Tor-Orya,2,0.817,0.0
+own,equal_family,tupi1275,Tupian,21,0.81,0.8571428571428571
+own,equal_family,tuuu1241,Tuu,3,0.81,0.0
+own,equal_family,ural1272,Uralic,24,0.81,0.9526532479414456
+own,equal_family,utoa1244,Uto-Aztecan,37,0.813,0.7542975556916122
+own,equal_family,waka1280,Wakashan,6,0.81,1.0
+own,equal_family,west2434,Western Daly,4,0.81,0.0
+own,equal_family,yuki1242,Yuki-Wappo,2,0.81,0.0
+own,families_at_least_10_languages,afro1255,Afro-Asiatic,112,0.824,0.7634381596439408
+own,families_at_least_10_languages,algi1248,Algic,30,0.818,0.7730829420970265
+own,families_at_least_10_languages,araw1281,Arawakan,27,0.824,0.7461121157323689
+own,families_at_least_10_languages,atha1245,Athabaskan-Eyak-Tlingit,23,0.824,1.0
+own,families_at_least_10_languages,atla1278,Atlantic-Congo,297,0.824,0.38912446216035546
+own,families_at_least_10_languages,aust1305,Austroasiatic,43,0.824,1.0
+own,families_at_least_10_languages,aust1307,Austronesian,308,0.825,0.1457144381593814
+own,families_at_least_10_languages,cent2225,Central Sudanic,23,0.824,0.8933389544688027
+own,families_at_least_10_languages,chib1249,Chibchan,16,0.824,0.6470588235294118
+own,families_at_least_10_languages,chuk1271,Chukotko-Kamchatkan,5,0.824,1.0
+own,families_at_least_10_languages,drav1251,Dravidian,19,0.824,0.0
+own,families_at_least_10_languages,eski1264,Eskimo-Aleut,10,0.824,1.0
+own,families_at_least_10_languages,gong1255,Ta-Ne-Omotic,10,0.824,0.0
+own,families_at_least_10_languages,guai1249,Guaicuruan,5,0.824,0.4444444444444444
+own,families_at_least_10_languages,gunw1250,Gunwinyguan,9,0.824,-0.043478260869565216
+own,families_at_least_10_languages,indo1319,Indo-European,128,0.825,0.9853566464102612
+own,families_at_least_10_languages,iroq1247,Iroquoian,8,0.824,1.0
+own,families_at_least_10_languages,mand1469,Mande,26,0.818,1.0
+own,families_at_least_10_languages,mang1423,Mangarrayi-Maran,4,0.824,0.0
+own,families_at_least_10_languages,mani1293,Maningrida,4,0.824,1.0
+own,families_at_least_10_languages,mirn1241,Mirndi,3,0.824,1.0
+own,families_at_least_10_languages,nakh1245,Nakh-Daghestanian,28,0.824,0.9395335444860351
+own,families_at_least_10_languages,nucl1708,Nuclear Torricelli,12,0.824,0.22535211267605634
+own,families_at_least_10_languages,nucl1709,Nuclear Trans New Guinea,66,0.824,0.4020227560050569
+own,families_at_least_10_languages,nucl1710,Nuclear-Macro-Je,13,0.824,0.6309148264984227
+own,families_at_least_10_languages,otom1299,Otomanguean,51,0.824,0.8365384615384616
+own,families_at_least_10_languages,pama1250,Pama-Nyungan,104,0.824,0.21366758069830394
+own,families_at_least_10_languages,pano1259,Pano-Tacanan,15,0.824,1.0
+own,families_at_least_10_languages,ramu1234,Ramu,5,0.824,0.2857142857142857
+own,families_at_least_10_languages,saha1256,Saharan,3,0.824,1.0
+own,families_at_least_10_languages,sali1255,Salishan,19,0.825,1.0
+own,families_at_least_10_languages,sali1297,Saliban,2,0.824,0.0
+own,families_at_least_10_languages,sepi1257,Sepik,11,0.824,0.6994535519125683
+own,families_at_least_10_languages,sino1245,Sino-Tibetan,117,0.824,0.9752648115882864
+own,families_at_least_10_languages,siou1252,Siouan,13,0.824,0.141321044546851
+own,families_at_least_10_languages,skoo1245,Sko,6,0.824,1.0
+own,families_at_least_10_languages,sout2772,Southern Daly,2,0.824,1.0
+own,families_at_least_10_languages,sout3418,South Bird's Head,2,0.824,1.0
+own,families_at_least_10_languages,suki1244,Suki-Gogodala,2,0.824,1.0
+own,families_at_least_10_languages,taik1256,Tai-Kadai,17,0.824,0.7769028871391076
+own,families_at_least_10_languages,timo1261,Timor-Alor-Pantar,7,0.824,1.0
+own,families_at_least_10_languages,toro1256,Tor-Orya,2,0.824,0.0
+own,families_at_least_10_languages,tupi1275,Tupian,21,0.824,0.8571428571428571
+own,families_at_least_10_languages,tuuu1241,Tuu,3,0.824,0.0
+own,families_at_least_10_languages,ural1272,Uralic,24,0.825,0.9526532479414456
+own,families_at_least_10_languages,utoa1244,Uto-Aztecan,37,0.825,0.6744773048921052
+own,families_at_least_10_languages,waka1280,Wakashan,6,0.824,1.0
+own,families_at_least_10_languages,west2434,Western Daly,4,0.824,0.0
+own,families_at_least_10_languages,yuki1242,Yuki-Wappo,2,0.824,0.0
+own,language_weighted_family,afro1255,Afro-Asiatic,112,0.829,0.7634381596439408
+own,language_weighted_family,algi1248,Algic,30,0.818,0.7730829420970265
+own,language_weighted_family,araw1281,Arawakan,27,0.829,0.7461121157323689
+own,language_weighted_family,atha1245,Athabaskan-Eyak-Tlingit,23,0.829,1.0
+own,language_weighted_family,atla1278,Atlantic-Congo,297,0.818,0.3885612720753785
+own,language_weighted_family,aust1305,Austroasiatic,43,0.834,1.0
+own,language_weighted_family,aust1307,Austronesian,308,0.832,0.03395739735606347
+own,language_weighted_family,cent2225,Central Sudanic,23,0.829,0.8933389544688027
+own,language_weighted_family,chib1249,Chibchan,16,0.826,0.6470588235294118
+own,language_weighted_family,chuk1271,Chukotko-Kamchatkan,5,0.829,1.0
+own,language_weighted_family,drav1251,Dravidian,19,0.829,0.0
+own,language_weighted_family,eski1264,Eskimo-Aleut,10,0.829,1.0
+own,language_weighted_family,gong1255,Ta-Ne-Omotic,10,0.829,0.0
+own,language_weighted_family,guai1249,Guaicuruan,5,0.829,0.4444444444444444
+own,language_weighted_family,gunw1250,Gunwinyguan,9,0.829,-0.043478260869565216
+own,language_weighted_family,indo1319,Indo-European,128,0.835,0.9853566464102612
+own,language_weighted_family,iroq1247,Iroquoian,8,0.829,1.0
+own,language_weighted_family,mand1469,Mande,26,0.829,1.0
+own,language_weighted_family,mang1423,Mangarrayi-Maran,4,0.829,0.0
+own,language_weighted_family,mani1293,Maningrida,4,0.829,1.0
+own,language_weighted_family,mirn1241,Mirndi,3,0.829,1.0
+own,language_weighted_family,nakh1245,Nakh-Daghestanian,28,0.829,0.9395335444860351
+own,language_weighted_family,nucl1708,Nuclear Torricelli,12,0.829,0.22535211267605634
+own,language_weighted_family,nucl1709,Nuclear Trans New Guinea,66,0.826,0.4020227560050569
+own,language_weighted_family,nucl1710,Nuclear-Macro-Je,13,0.829,0.6309148264984227
+own,language_weighted_family,otom1299,Otomanguean,51,0.829,0.8365384615384616
+own,language_weighted_family,pama1250,Pama-Nyungan,104,0.829,0.21447117327061269
+own,language_weighted_family,pano1259,Pano-Tacanan,15,0.829,1.0
+own,language_weighted_family,ramu1234,Ramu,5,0.829,0.2857142857142857
+own,language_weighted_family,saha1256,Saharan,3,0.829,1.0
+own,language_weighted_family,sali1255,Salishan,19,0.829,0.7906072174602031
+own,language_weighted_family,sali1297,Saliban,2,0.829,0.0
+own,language_weighted_family,sepi1257,Sepik,11,0.829,0.6994535519125683
+own,language_weighted_family,sino1245,Sino-Tibetan,117,0.818,0.9752648115882864
+own,language_weighted_family,siou1252,Siouan,13,0.829,0.141321044546851
+own,language_weighted_family,skoo1245,Sko,6,0.829,1.0
+own,language_weighted_family,sout2772,Southern Daly,2,0.829,0.0
+own,language_weighted_family,sout3418,South Bird's Head,2,0.829,1.0
+own,language_weighted_family,suki1244,Suki-Gogodala,2,0.829,1.0
+own,language_weighted_family,taik1256,Tai-Kadai,17,0.829,0.7769028871391076
+own,language_weighted_family,timo1261,Timor-Alor-Pantar,7,0.829,1.0
+own,language_weighted_family,toro1256,Tor-Orya,2,0.829,0.0
+own,language_weighted_family,tupi1275,Tupian,21,0.829,0.8571428571428571
+own,language_weighted_family,tuuu1241,Tuu,3,0.829,0.0
+own,language_weighted_family,ural1272,Uralic,24,0.832,0.9526532479414456
+own,language_weighted_family,utoa1244,Uto-Aztecan,37,0.832,0.6744773048921052
+own,language_weighted_family,waka1280,Wakashan,6,0.829,1.0
+own,language_weighted_family,west2434,Western Daly,4,0.829,0.0
+own,language_weighted_family,yuki1242,Yuki-Wappo,2,0.829,0.0
+own,pooled_all_wals,afro1255,Afro-Asiatic,112,0.864,0.9492010254160288
+own,pooled_all_wals,algi1248,Algic,30,0.864,0.7730829420970265
+own,pooled_all_wals,araw1281,Arawakan,27,0.864,0.7336279630373644
+own,pooled_all_wals,atha1245,Athabaskan-Eyak-Tlingit,23,0.864,1.0
+own,pooled_all_wals,atla1278,Atlantic-Congo,297,0.806,0.31514451633160895
+own,pooled_all_wals,aust1305,Austroasiatic,43,0.864,0.0
+own,pooled_all_wals,aust1307,Austronesian,308,0.864,0.03395739735606347
+own,pooled_all_wals,cent2225,Central Sudanic,23,0.864,0.8933389544688027
+own,pooled_all_wals,chib1249,Chibchan,16,0.864,1.0
+own,pooled_all_wals,chuk1271,Chukotko-Kamchatkan,5,0.864,0.0
+own,pooled_all_wals,drav1251,Dravidian,19,0.864,0.0
+own,pooled_all_wals,eski1264,Eskimo-Aleut,10,0.864,1.0
+own,pooled_all_wals,gong1255,Ta-Ne-Omotic,10,0.864,0.0
+own,pooled_all_wals,guai1249,Guaicuruan,5,0.864,0.4444444444444444
+own,pooled_all_wals,gunw1250,Gunwinyguan,9,0.864,-0.043478260869565216
+own,pooled_all_wals,indo1319,Indo-European,128,0.864,0.627885104506969
+own,pooled_all_wals,iroq1247,Iroquoian,8,0.864,1.0
+own,pooled_all_wals,mand1469,Mande,26,0.864,0.0
+own,pooled_all_wals,mang1423,Mangarrayi-Maran,4,0.864,0.0
+own,pooled_all_wals,mani1293,Maningrida,4,0.864,0.0
+own,pooled_all_wals,mirn1241,Mirndi,3,0.864,1.0
+own,pooled_all_wals,nakh1245,Nakh-Daghestanian,28,0.864,0.9395335444860351
+own,pooled_all_wals,nucl1708,Nuclear Torricelli,12,0.864,0.22535211267605634
+own,pooled_all_wals,nucl1709,Nuclear Trans New Guinea,66,0.864,0.5477667577278661
+own,pooled_all_wals,nucl1710,Nuclear-Macro-Je,13,0.864,0.6309148264984227
+own,pooled_all_wals,otom1299,Otomanguean,51,0.864,0.9281207311520198
+own,pooled_all_wals,pama1250,Pama-Nyungan,104,0.864,0.21447117327061269
+own,pooled_all_wals,pano1259,Pano-Tacanan,15,0.864,1.0
+own,pooled_all_wals,ramu1234,Ramu,5,0.864,0.2857142857142857
+own,pooled_all_wals,saha1256,Saharan,3,0.864,1.0
+own,pooled_all_wals,sali1255,Salishan,19,0.864,0.7906072174602031
+own,pooled_all_wals,sali1297,Saliban,2,0.864,0.0
+own,pooled_all_wals,sepi1257,Sepik,11,0.864,0.6994535519125683
+own,pooled_all_wals,sino1245,Sino-Tibetan,117,0.864,0.95699212172086
+own,pooled_all_wals,siou1252,Siouan,13,0.864,0.0
+own,pooled_all_wals,skoo1245,Sko,6,0.864,1.0
+own,pooled_all_wals,sout2772,Southern Daly,2,0.864,0.0
+own,pooled_all_wals,sout3418,South Bird's Head,2,0.864,0.0
+own,pooled_all_wals,suki1244,Suki-Gogodala,2,0.864,1.0
+own,pooled_all_wals,taik1256,Tai-Kadai,17,0.864,0.7769028871391076
+own,pooled_all_wals,timo1261,Timor-Alor-Pantar,7,0.864,0.3333333333333333
+own,pooled_all_wals,toro1256,Tor-Orya,2,0.864,0.0
+own,pooled_all_wals,tupi1275,Tupian,21,0.864,0.8474114441416893
+own,pooled_all_wals,tuuu1241,Tuu,3,0.864,0.0
+own,pooled_all_wals,ural1272,Uralic,24,0.864,0.0
+own,pooled_all_wals,utoa1244,Uto-Aztecan,37,0.864,0.2448198256460667
+own,pooled_all_wals,waka1280,Wakashan,6,0.864,1.0
+own,pooled_all_wals,west2434,Western Daly,4,0.864,0.0
+own,pooled_all_wals,yuki1242,Yuki-Wappo,2,0.864,0.0
+max,equal_family,afro1255,Afro-Asiatic,112,0.798,0.4919621021130524
+max,equal_family,algi1248,Algic,30,0.798,0.029267136678713192
+max,equal_family,araw1281,Arawakan,27,0.798,0.5757527983603973
+max,equal_family,atha1245,Athabaskan-Eyak-Tlingit,23,0.798,1.0
+max,equal_family,atla1278,Atlantic-Congo,297,0.798,0.07517031922693222
+max,equal_family,aust1305,Austroasiatic,43,0.798,1.0
+max,equal_family,aust1307,Austronesian,308,0.798,0.14320836154872565
+max,equal_family,cent2225,Central Sudanic,23,0.798,0.8933389544688027
+max,equal_family,chib1249,Chibchan,16,0.798,0.55
+max,equal_family,chuk1271,Chukotko-Kamchatkan,5,0.798,1.0
+max,equal_family,drav1251,Dravidian,19,0.798,0.41045571365887296
+max,equal_family,eski1264,Eskimo-Aleut,10,0.798,1.0
+max,equal_family,gong1255,Ta-Ne-Omotic,10,0.798,0.0
+max,equal_family,guai1249,Guaicuruan,5,0.798,0.4444444444444444
+max,equal_family,gunw1250,Gunwinyguan,9,0.798,-0.043478260869565216
+max,equal_family,indo1319,Indo-European,128,0.798,0.9964135670241137
+max,equal_family,iroq1247,Iroquoian,8,0.798,0.5555555555555556
+max,equal_family,mand1469,Mande,26,0.798,0.4836053733930377
+max,equal_family,mang1423,Mangarrayi-Maran,4,0.798,0.0
+max,equal_family,mani1293,Maningrida,4,0.798,1.0
+max,equal_family,mirn1241,Mirndi,3,0.798,1.0
+max,equal_family,nakh1245,Nakh-Daghestanian,28,0.798,0.7358445542866883
+max,equal_family,nucl1708,Nuclear Torricelli,12,0.798,0.22535211267605634
+max,equal_family,nucl1709,Nuclear Trans New Guinea,66,0.798,0.333355172639717
+max,equal_family,nucl1710,Nuclear-Macro-Je,13,0.798,0.6309148264984227
+max,equal_family,otom1299,Otomanguean,51,0.798,0.8036951501154734
+max,equal_family,pama1250,Pama-Nyungan,104,0.798,0.1958846166842843
+max,equal_family,pano1259,Pano-Tacanan,15,0.798,1.0
+max,equal_family,ramu1234,Ramu,5,0.807,1.0
+max,equal_family,saha1256,Saharan,3,0.798,1.0
+max,equal_family,sali1255,Salishan,19,0.798,1.0
+max,equal_family,sali1297,Saliban,2,0.798,0.0
+max,equal_family,sepi1257,Sepik,11,0.798,0.5669291338582677
+max,equal_family,sino1245,Sino-Tibetan,117,0.798,0.8261912336355356
+max,equal_family,siou1252,Siouan,13,0.798,0.141321044546851
+max,equal_family,skoo1245,Sko,6,0.798,1.0
+max,equal_family,sout2772,Southern Daly,2,0.798,1.0
+max,equal_family,sout3418,South Bird's Head,2,0.798,1.0
+max,equal_family,suki1244,Suki-Gogodala,2,0.798,1.0
+max,equal_family,taik1256,Tai-Kadai,17,0.798,0.5265822784810127
+max,equal_family,timo1261,Timor-Alor-Pantar,7,0.798,0.18181818181818182
+max,equal_family,toro1256,Tor-Orya,2,0.808,1.0
+max,equal_family,tupi1275,Tupian,21,0.798,0.8571428571428571
+max,equal_family,tuuu1241,Tuu,3,0.798,0.0
+max,equal_family,ural1272,Uralic,24,0.798,0.9526532479414456
+max,equal_family,utoa1244,Uto-Aztecan,37,0.803,0.7542975556916122
+max,equal_family,waka1280,Wakashan,6,0.798,1.0
+max,equal_family,west2434,Western Daly,4,0.798,0.0
+max,equal_family,yuki1242,Yuki-Wappo,2,0.798,0.0
+max,families_at_least_10_languages,afro1255,Afro-Asiatic,112,0.818,0.4919621021130524
+max,families_at_least_10_languages,algi1248,Algic,30,0.823,0.0580817730225449
+max,families_at_least_10_languages,araw1281,Arawakan,27,0.818,0.7461121157323689
+max,families_at_least_10_languages,atha1245,Athabaskan-Eyak-Tlingit,23,0.823,1.0
+max,families_at_least_10_languages,atla1278,Atlantic-Congo,297,0.823,0.08966536784534314
+max,families_at_least_10_languages,aust1305,Austroasiatic,43,0.823,1.0
+max,families_at_least_10_languages,aust1307,Austronesian,308,0.823,0.14547595783026962
+max,families_at_least_10_languages,cent2225,Central Sudanic,23,0.823,0.8933389544688027
+max,families_at_least_10_languages,chib1249,Chibchan,16,0.818,0.55
+max,families_at_least_10_languages,chuk1271,Chukotko-Kamchatkan,5,0.823,1.0
+max,families_at_least_10_languages,drav1251,Dravidian,19,0.823,0.41045571365887296
+max,families_at_least_10_languages,eski1264,Eskimo-Aleut,10,0.823,1.0
+max,families_at_least_10_languages,gong1255,Ta-Ne-Omotic,10,0.823,0.0
+max,families_at_least_10_languages,guai1249,Guaicuruan,5,0.823,0.4444444444444444
+max,families_at_least_10_languages,gunw1250,Gunwinyguan,9,0.823,-0.043478260869565216
+max,families_at_least_10_languages,indo1319,Indo-European,128,0.823,0.9853566464102612
+max,families_at_least_10_languages,iroq1247,Iroquoian,8,0.823,0.5555555555555556
+max,families_at_least_10_languages,mand1469,Mande,26,0.823,0.48913220228738685
+max,families_at_least_10_languages,mang1423,Mangarrayi-Maran,4,0.823,0.0
+max,families_at_least_10_languages,mani1293,Maningrida,4,0.823,1.0
+max,families_at_least_10_languages,mirn1241,Mirndi,3,0.823,1.0
+max,families_at_least_10_languages,nakh1245,Nakh-Daghestanian,28,0.818,0.9395335444860351
+max,families_at_least_10_languages,nucl1708,Nuclear Torricelli,12,0.823,0.22535211267605634
+max,families_at_least_10_languages,nucl1709,Nuclear Trans New Guinea,66,0.818,0.3866090818622573
+max,families_at_least_10_languages,nucl1710,Nuclear-Macro-Je,13,0.823,0.6309148264984227
+max,families_at_least_10_languages,otom1299,Otomanguean,51,0.818,0.8365384615384616
+max,families_at_least_10_languages,pama1250,Pama-Nyungan,104,0.823,0.21366758069830394
+max,families_at_least_10_languages,pano1259,Pano-Tacanan,15,0.823,1.0
+max,families_at_least_10_languages,ramu1234,Ramu,5,0.823,0.2857142857142857
+max,families_at_least_10_languages,saha1256,Saharan,3,0.823,1.0
+max,families_at_least_10_languages,sali1255,Salishan,19,0.823,1.0
+max,families_at_least_10_languages,sali1297,Saliban,2,0.823,0.0
+max,families_at_least_10_languages,sepi1257,Sepik,11,0.823,0.5669291338582677
+max,families_at_least_10_languages,sino1245,Sino-Tibetan,117,0.823,0.8664940624680302
+max,families_at_least_10_languages,siou1252,Siouan,13,0.823,0.141321044546851
+max,families_at_least_10_languages,skoo1245,Sko,6,0.823,1.0
+max,families_at_least_10_languages,sout2772,Southern Daly,2,0.823,1.0
+max,families_at_least_10_languages,sout3418,South Bird's Head,2,0.823,1.0
+max,families_at_least_10_languages,suki1244,Suki-Gogodala,2,0.823,1.0
+max,families_at_least_10_languages,taik1256,Tai-Kadai,17,0.818,0.7329842931937173
+max,families_at_least_10_languages,timo1261,Timor-Alor-Pantar,7,0.823,0.18181818181818182
+max,families_at_least_10_languages,toro1256,Tor-Orya,2,0.823,0.0
+max,families_at_least_10_languages,tupi1275,Tupian,21,0.823,0.8571428571428571
+max,families_at_least_10_languages,tuuu1241,Tuu,3,0.823,0.0
+max,families_at_least_10_languages,ural1272,Uralic,24,0.829,0.9526532479414456
+max,families_at_least_10_languages,utoa1244,Uto-Aztecan,37,0.829,0.6744773048921052
+max,families_at_least_10_languages,waka1280,Wakashan,6,0.823,1.0
+max,families_at_least_10_languages,west2434,Western Daly,4,0.823,0.0
+max,families_at_least_10_languages,yuki1242,Yuki-Wappo,2,0.823,0.0
+max,language_weighted_family,afro1255,Afro-Asiatic,112,0.823,0.4919621021130524
+max,language_weighted_family,algi1248,Algic,30,0.823,0.0580817730225449
+max,language_weighted_family,araw1281,Arawakan,27,0.823,0.7461121157323689
+max,language_weighted_family,atha1245,Athabaskan-Eyak-Tlingit,23,0.823,1.0
+max,language_weighted_family,atla1278,Atlantic-Congo,297,0.823,0.08966536784534314
+max,language_weighted_family,aust1305,Austroasiatic,43,0.823,1.0
+max,language_weighted_family,aust1307,Austronesian,308,0.823,0.14547595783026962
+max,language_weighted_family,cent2225,Central Sudanic,23,0.823,0.8933389544688027
+max,language_weighted_family,chib1249,Chibchan,16,0.823,0.6470588235294118
+max,language_weighted_family,chuk1271,Chukotko-Kamchatkan,5,0.823,1.0
+max,language_weighted_family,drav1251,Dravidian,19,0.823,0.41045571365887296
+max,language_weighted_family,eski1264,Eskimo-Aleut,10,0.823,1.0
+max,language_weighted_family,gong1255,Ta-Ne-Omotic,10,0.823,0.0
+max,language_weighted_family,guai1249,Guaicuruan,5,0.823,0.4444444444444444
+max,language_weighted_family,gunw1250,Gunwinyguan,9,0.823,-0.043478260869565216
+max,language_weighted_family,indo1319,Indo-European,128,0.829,0.9853566464102612
+max,language_weighted_family,iroq1247,Iroquoian,8,0.823,0.5555555555555556
+max,language_weighted_family,mand1469,Mande,26,0.823,0.48913220228738685
+max,language_weighted_family,mang1423,Mangarrayi-Maran,4,0.823,0.0
+max,language_weighted_family,mani1293,Maningrida,4,0.823,1.0
+max,language_weighted_family,mirn1241,Mirndi,3,0.823,1.0
+max,language_weighted_family,nakh1245,Nakh-Daghestanian,28,0.823,0.9395335444860351
+max,language_weighted_family,nucl1708,Nuclear Torricelli,12,0.823,0.22535211267605634
+max,language_weighted_family,nucl1709,Nuclear Trans New Guinea,66,0.823,0.3866090818622573
+max,language_weighted_family,nucl1710,Nuclear-Macro-Je,13,0.823,0.6309148264984227
+max,language_weighted_family,otom1299,Otomanguean,51,0.823,0.8365384615384616
+max,language_weighted_family,pama1250,Pama-Nyungan,104,0.823,0.21366758069830394
+max,language_weighted_family,pano1259,Pano-Tacanan,15,0.823,1.0
+max,language_weighted_family,ramu1234,Ramu,5,0.823,0.2857142857142857
+max,language_weighted_family,saha1256,Saharan,3,0.823,1.0
+max,language_weighted_family,sali1255,Salishan,19,0.823,1.0
+max,language_weighted_family,sali1297,Saliban,2,0.823,0.0
+max,language_weighted_family,sepi1257,Sepik,11,0.823,0.5669291338582677
+max,language_weighted_family,sino1245,Sino-Tibetan,117,0.823,0.8664940624680302
+max,language_weighted_family,siou1252,Siouan,13,0.823,0.141321044546851
+max,language_weighted_family,skoo1245,Sko,6,0.823,1.0
+max,language_weighted_family,sout2772,Southern Daly,2,0.823,1.0
+max,language_weighted_family,sout3418,South Bird's Head,2,0.823,1.0
+max,language_weighted_family,suki1244,Suki-Gogodala,2,0.823,1.0
+max,language_weighted_family,taik1256,Tai-Kadai,17,0.823,0.7329842931937173
+max,language_weighted_family,timo1261,Timor-Alor-Pantar,7,0.823,0.18181818181818182
+max,language_weighted_family,toro1256,Tor-Orya,2,0.823,0.0
+max,language_weighted_family,tupi1275,Tupian,21,0.823,0.8571428571428571
+max,language_weighted_family,tuuu1241,Tuu,3,0.823,0.0
+max,language_weighted_family,ural1272,Uralic,24,0.825,0.9526532479414456
+max,language_weighted_family,utoa1244,Uto-Aztecan,37,0.823,0.6744773048921052
+max,language_weighted_family,waka1280,Wakashan,6,0.823,1.0
+max,language_weighted_family,west2434,Western Daly,4,0.823,0.0
+max,language_weighted_family,yuki1242,Yuki-Wappo,2,0.823,0.0
+max,pooled_all_wals,afro1255,Afro-Asiatic,112,0.972,0.7867694334237639
+max,pooled_all_wals,algi1248,Algic,30,0.972,0.0
+max,pooled_all_wals,araw1281,Arawakan,27,0.972,0.0
+max,pooled_all_wals,atha1245,Athabaskan-Eyak-Tlingit,23,0.972,0.0
+max,pooled_all_wals,atla1278,Atlantic-Congo,297,0.855,0.09554062716936516
+max,pooled_all_wals,aust1305,Austroasiatic,43,0.972,0.0
+max,pooled_all_wals,aust1307,Austronesian,308,0.855,0.16006711729043413
+max,pooled_all_wals,cent2225,Central Sudanic,23,0.972,0.0
+max,pooled_all_wals,chib1249,Chibchan,16,0.972,0.0
+max,pooled_all_wals,chuk1271,Chukotko-Kamchatkan,5,0.972,0.0
+max,pooled_all_wals,drav1251,Dravidian,19,0.972,0.0
+max,pooled_all_wals,eski1264,Eskimo-Aleut,10,0.972,0.0
+max,pooled_all_wals,gong1255,Ta-Ne-Omotic,10,0.972,0.0
+max,pooled_all_wals,guai1249,Guaicuruan,5,0.972,0.0
+max,pooled_all_wals,gunw1250,Gunwinyguan,9,0.972,0.0
+max,pooled_all_wals,indo1319,Indo-European,128,0.972,0.0
+max,pooled_all_wals,iroq1247,Iroquoian,8,0.972,0.0
+max,pooled_all_wals,mand1469,Mande,26,0.972,0.0
+max,pooled_all_wals,mang1423,Mangarrayi-Maran,4,0.972,0.0
+max,pooled_all_wals,mani1293,Maningrida,4,0.972,0.0
+max,pooled_all_wals,mirn1241,Mirndi,3,0.972,0.0
+max,pooled_all_wals,nakh1245,Nakh-Daghestanian,28,0.972,0.0
+max,pooled_all_wals,nucl1708,Nuclear Torricelli,12,0.972,0.0
+max,pooled_all_wals,nucl1709,Nuclear Trans New Guinea,66,0.972,0.963141480011341
+max,pooled_all_wals,nucl1710,Nuclear-Macro-Je,13,0.972,1.0
+max,pooled_all_wals,otom1299,Otomanguean,51,0.972,0.7343297152923793
+max,pooled_all_wals,pama1250,Pama-Nyungan,104,0.972,0.0
+max,pooled_all_wals,pano1259,Pano-Tacanan,15,0.972,0.0
+max,pooled_all_wals,ramu1234,Ramu,5,0.972,0.0
+max,pooled_all_wals,saha1256,Saharan,3,0.972,0.0
+max,pooled_all_wals,sali1255,Salishan,19,0.972,0.0
+max,pooled_all_wals,sali1297,Saliban,2,0.972,0.0
+max,pooled_all_wals,sepi1257,Sepik,11,0.972,0.0
+max,pooled_all_wals,sino1245,Sino-Tibetan,117,0.972,0.0
+max,pooled_all_wals,siou1252,Siouan,13,0.972,0.0
+max,pooled_all_wals,skoo1245,Sko,6,0.972,0.0
+max,pooled_all_wals,sout2772,Southern Daly,2,0.972,0.0
+max,pooled_all_wals,sout3418,South Bird's Head,2,0.972,0.0
+max,pooled_all_wals,suki1244,Suki-Gogodala,2,0.972,0.0
+max,pooled_all_wals,taik1256,Tai-Kadai,17,0.972,0.0
+max,pooled_all_wals,timo1261,Timor-Alor-Pantar,7,0.972,0.18181818181818182
+max,pooled_all_wals,toro1256,Tor-Orya,2,0.972,0.0
+max,pooled_all_wals,tupi1275,Tupian,21,0.972,0.0
+max,pooled_all_wals,tuuu1241,Tuu,3,0.972,0.0
+max,pooled_all_wals,ural1272,Uralic,24,0.972,0.0
+max,pooled_all_wals,utoa1244,Uto-Aztecan,37,0.972,0.0
+max,pooled_all_wals,waka1280,Wakashan,6,0.972,0.0
+max,pooled_all_wals,west2434,Western Daly,4,0.972,0.0
+max,pooled_all_wals,yuki1242,Yuki-Wappo,2,0.972,0.0

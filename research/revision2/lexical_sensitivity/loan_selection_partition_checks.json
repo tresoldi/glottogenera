@@ -1,0 +1,32 @@
+[
+  {
+    "rule": "own",
+    "threshold": "fixed_0.75",
+    "different_genus_ids": 75
+  },
+  {
+    "rule": "own",
+    "threshold": "fixed_0.81",
+    "different_genus_ids": 0
+  },
+  {
+    "rule": "own",
+    "threshold": "recalibrated",
+    "different_genus_ids": 0
+  },
+  {
+    "rule": "max",
+    "threshold": "fixed_0.75",
+    "different_genus_ids": 75
+  },
+  {
+    "rule": "max",
+    "threshold": "fixed_0.81",
+    "different_genus_ids": 0
+  },
+  {
+    "rule": "max",
+    "threshold": "recalibrated",
+    "different_genus_ids": 15
+  }
+]

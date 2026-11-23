@@ -1,0 +1,425 @@
+{
+  "without_kogan": [
+    {
+      "measure": "asjp:pmi-asymcat-smoothed",
+      "mean_within_dataset_spearman": 0.6745811119616919,
+      "qualifying_datasets": 12,
+      "per_dataset": [
+        {
+          "dataset": "abvd2026",
+          "pairs": 1500,
+          "rho": 0.6300619998842024
+        },
+        {
+          "dataset": "abvdphilippines",
+          "pairs": 1484,
+          "rho": 0.7068423760521872
+        },
+        {
+          "dataset": "bowernpny",
+          "pairs": 1500,
+          "rho": 0.5478988342000469
+        },
+        {
+          "dataset": "dravlex",
+          "pairs": 105,
+          "rho": 0.8073583121635445
+        },
+        {
+          "dataset": "gerarditupi",
+          "pairs": 66,
+          "rho": 0.6515291989473447
+        },
+        {
+          "dataset": "grollemundbantu",
+          "pairs": 1500,
+          "rho": 0.5428948859345889
+        },
+        {
+          "dataset": "iecor",
+          "pairs": 1500,
+          "rho": 0.657364347374819
+        },
+        {
+          "dataset": "peirosaustroasiatic",
+          "pairs": 210,
+          "rho": 0.7015691731286229
+        },
+        {
+          "dataset": "sagartst",
+          "pairs": 253,
+          "rho": 0.5930992711472296
+        },
+        {
+          "dataset": "savelyevturkic",
+          "pairs": 105,
+          "rho": 0.6435096885035961
+        },
+        {
+          "dataset": "tuled",
+          "pairs": 190,
+          "rho": 0.7526448743918828
+        },
+        {
+          "dataset": "uralex",
+          "pairs": 276,
+          "rho": 0.8602003818122373
+        }
+      ]
+    },
+    {
+      "measure": "asjp:pmi",
+      "mean_within_dataset_spearman": 0.6763997039598603,
+      "qualifying_datasets": 12,
+      "per_dataset": [
+        {
+          "dataset": "abvd2026",
+          "pairs": 1500,
+          "rho": 0.6296741069354393
+        },
+        {
+          "dataset": "abvdphilippines",
+          "pairs": 1484,
+          "rho": 0.7063885736676903
+        },
+        {
+          "dataset": "bowernpny",
+          "pairs": 1500,
+          "rho": 0.5578045503396343
+        },
+        {
+          "dataset": "dravlex",
+          "pairs": 105,
+          "rho": 0.8037444976321028
+        },
+        {
+          "dataset": "gerarditupi",
+          "pairs": 66,
+          "rho": 0.653725787885486
+        },
+        {
+          "dataset": "grollemundbantu",
+          "pairs": 1500,
+          "rho": 0.547045627505692
+        },
+        {
+          "dataset": "iecor",
+          "pairs": 1500,
+          "rho": 0.6533851889786793
+        },
+        {
+          "dataset": "peirosaustroasiatic",
+          "pairs": 210,
+          "rho": 0.7055289456043703
+        },
+        {
+          "dataset": "sagartst",
+          "pairs": 253,
+          "rho": 0.5969592770892768
+        },
+        {
+          "dataset": "savelyevturkic",
+          "pairs": 105,
+          "rho": 0.6366113111161168
+        },
+        {
+          "dataset": "tuled",
+          "pairs": 190,
+          "rho": 0.7579868888929508
+        },
+        {
+          "dataset": "uralex",
+          "pairs": 276,
+          "rho": 0.8679416918708835
+        }
+      ]
+    },
+    {
+      "measure": "asjp:ldnd (released)",
+      "mean_within_dataset_spearman": 0.6414228611591105,
+      "qualifying_datasets": 12,
+      "per_dataset": [
+        {
+          "dataset": "abvd2026",
+          "pairs": 1500,
+          "rho": 0.5921051738426744
+        },
+        {
+          "dataset": "abvdphilippines",
+          "pairs": 1484,
+          "rho": 0.6880522047640781
+        },
+        {
+          "dataset": "bowernpny",
+          "pairs": 1500,
+          "rho": 0.5402866549192225
+        },
+        {
+          "dataset": "dravlex",
+          "pairs": 105,
+          "rho": 0.800348445238854
+        },
+        {
+          "dataset": "gerarditupi",
+          "pairs": 66,
+          "rho": 0.5892925123666759
+        },
+        {
+          "dataset": "grollemundbantu",
+          "pairs": 1500,
+          "rho": 0.5334427545319858
+        },
+        {
+          "dataset": "iecor",
+          "pairs": 1500,
+          "rho": 0.6525636260294889
+        },
+        {
+          "dataset": "peirosaustroasiatic",
+          "pairs": 210,
+          "rho": 0.6413632657793182
+        },
+        {
+          "dataset": "sagartst",
+          "pairs": 253,
+          "rho": 0.5122985802729736
+        },
+        {
+          "dataset": "savelyevturkic",
+          "pairs": 105,
+          "rho": 0.5550133614470759
+        },
+        {
+          "dataset": "tuled",
+          "pairs": 190,
+          "rho": 0.7208841222739211
+        },
+        {
+          "dataset": "uralex",
+          "pairs": 276,
+          "rho": 0.8714236324430588
+        }
+      ]
+    }
+  ],
+  "redistributed_export_sha256": "29d022f80335653001527c5d37e52acf616bd4e778c87bb93f3a6c90ed96807c",
+  "precision": "Calculated from archived six-significant-digit pair values; descriptive sensitivity, not a new training experiment or estimator-isolation test.",
+  "historical_full": [
+    {
+      "measure": "asjp:pmi-asymcat-smoothed",
+      "mean_within_dataset_spearman": 0.6829470231065837,
+      "qualifying_datasets": 13,
+      "per_dataset": [
+        {
+          "dataset": "abvd2026",
+          "pairs": 1500,
+          "rho": 0.6300619998842024
+        },
+        {
+          "dataset": "abvdphilippines",
+          "pairs": 1484,
+          "rho": 0.7068423760521872
+        },
+        {
+          "dataset": "bowernpny",
+          "pairs": 1500,
+          "rho": 0.5478988342000469
+        },
+        {
+          "dataset": "dravlex",
+          "pairs": 105,
+          "rho": 0.8073583121635445
+        },
+        {
+          "dataset": "gerarditupi",
+          "pairs": 66,
+          "rho": 0.6515291989473447
+        },
+        {
+          "dataset": "grollemundbantu",
+          "pairs": 1500,
+          "rho": 0.5428948859345889
+        },
+        {
+          "dataset": "iecor",
+          "pairs": 1500,
+          "rho": 0.657364347374819
+        },
+        {
+          "dataset": "kogansemitic",
+          "pairs": 66,
+          "rho": 0.7833379568452862
+        },
+        {
+          "dataset": "peirosaustroasiatic",
+          "pairs": 210,
+          "rho": 0.7015691731286229
+        },
+        {
+          "dataset": "sagartst",
+          "pairs": 253,
+          "rho": 0.5930992711472296
+        },
+        {
+          "dataset": "savelyevturkic",
+          "pairs": 105,
+          "rho": 0.6435096885035961
+        },
+        {
+          "dataset": "tuled",
+          "pairs": 190,
+          "rho": 0.7526448743918828
+        },
+        {
+          "dataset": "uralex",
+          "pairs": 276,
+          "rho": 0.8602003818122373
+        }
+      ]
+    },
+    {
+      "measure": "asjp:pmi",
+      "mean_within_dataset_spearman": 0.6846739198286499,
+      "qualifying_datasets": 13,
+      "per_dataset": [
+        {
+          "dataset": "abvd2026",
+          "pairs": 1500,
+          "rho": 0.6296741069354393
+        },
+        {
+          "dataset": "abvdphilippines",
+          "pairs": 1484,
+          "rho": 0.7063885736676903
+        },
+        {
+          "dataset": "bowernpny",
+          "pairs": 1500,
+          "rho": 0.5578045503396343
+        },
+        {
+          "dataset": "dravlex",
+          "pairs": 105,
+          "rho": 0.8037444976321028
+        },
+        {
+          "dataset": "gerarditupi",
+          "pairs": 66,
+          "rho": 0.653725787885486
+        },
+        {
+          "dataset": "grollemundbantu",
+          "pairs": 1500,
+          "rho": 0.547045627505692
+        },
+        {
+          "dataset": "iecor",
+          "pairs": 1500,
+          "rho": 0.6533851889786793
+        },
+        {
+          "dataset": "kogansemitic",
+          "pairs": 66,
+          "rho": 0.7839645102541262
+        },
+        {
+          "dataset": "peirosaustroasiatic",
+          "pairs": 210,
+          "rho": 0.7055289456043703
+        },
+        {
+          "dataset": "sagartst",
+          "pairs": 253,
+          "rho": 0.5969592770892768
+        },
+        {
+          "dataset": "savelyevturkic",
+          "pairs": 105,
+          "rho": 0.6366113111161168
+        },
+        {
+          "dataset": "tuled",
+          "pairs": 190,
+          "rho": 0.7579868888929508
+        },
+        {
+          "dataset": "uralex",
+          "pairs": 276,
+          "rho": 0.8679416918708835
+        }
+      ]
+    },
+    {
+      "measure": "asjp:ldnd (released)",
+      "mean_within_dataset_spearman": 0.6515714774184946,
+      "qualifying_datasets": 13,
+      "per_dataset": [
+        {
+          "dataset": "abvd2026",
+          "pairs": 1500,
+          "rho": 0.5921051738426744
+        },
+        {
+          "dataset": "abvdphilippines",
+          "pairs": 1484,
+          "rho": 0.6880522047640781
+        },
+        {
+          "dataset": "bowernpny",
+          "pairs": 1500,
+          "rho": 0.5402866549192225
+        },
+        {
+          "dataset": "dravlex",
+          "pairs": 105,
+          "rho": 0.800348445238854
+        },
+        {
+          "dataset": "gerarditupi",
+          "pairs": 66,
+          "rho": 0.5892925123666759
+        },
+        {
+          "dataset": "grollemundbantu",
+          "pairs": 1500,
+          "rho": 0.5334427545319858
+        },
+        {
+          "dataset": "iecor",
+          "pairs": 1500,
+          "rho": 0.6525636260294889
+        },
+        {
+          "dataset": "kogansemitic",
+          "pairs": 66,
+          "rho": 0.7733548725311037
+        },
+        {
+          "dataset": "peirosaustroasiatic",
+          "pairs": 210,
+          "rho": 0.6413632657793182
+        },
+        {
+          "dataset": "sagartst",
+          "pairs": 253,
+          "rho": 0.5122985802729736
+        },
+        {
+          "dataset": "savelyevturkic",
+          "pairs": 105,
+          "rho": 0.5550133614470759
+        },
+        {
+          "dataset": "tuled",
+          "pairs": 190,
+          "rho": 0.7208841222739211
+        },
+        {
+          "dataset": "uralex",
+          "pairs": 276,
+          "rho": 0.8714236324430588
+        }
+      ]
+    }
+  ]
+}
