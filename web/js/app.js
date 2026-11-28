@@ -475,8 +475,8 @@
       <p>Genera defined by a divergence threshold on a language tree, for genealogically balanced language samples.
       This site shows the released genera for the ${int(S.data.languages.length)} languages of Glottolog ${esc(S.data.meta.glottolog)}.</p>
       <div class="definition">Given a rooted tree over a set of languages and a divergence for its clades, a <i>genus</i> is the largest
-      clade whose divergence does not exceed a threshold δ; a clade whose own divergence cannot be measured takes the largest value among
-      its immediate sub-clades, and one with no measurement anywhere within it counts as not exceeding δ. The tree can be an expert
+      clade for which divergence does not exceed a threshold δ; where a clade's own divergence cannot be measured, it takes the largest value
+      among its immediate sub-clades, and one with no measurement anywhere within it is counted as not exceeding δ. The tree can be an expert
       classification or one estimated from data, and the divergence any measure of how far apart a clade's languages are.</div>
       <p>In the release, the tree is Glottolog ${esc(S.data.meta.glottolog)}; the divergence of a clade is the mean lexical distance between
       its languages on different branches, computed from alignments of their 40-concept ASJP wordlists; and δ = ${S.data.meta.delta}

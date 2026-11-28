@@ -13,9 +13,10 @@ the major branches of Indo-European (Germanic, Romance, Slavic, Indo-Aryan,
 Iranian, …), with a time depth of no more than about 3,500–4,000 years.
 Operationally, for any rooted language tree and any divergence of its clades:
 
-> A **genus** is the largest clade whose divergence does not exceed a threshold
-> δ; a clade without a measurement takes the largest value of its sub-clades,
-> and one with none anywhere within it counts as not exceeding δ.
+> A **genus** is the largest clade for which divergence does not exceed a
+> threshold δ; where a clade's own divergence cannot be measured, it takes the
+> largest value among its immediate sub-clades, and one with no measurement
+> anywhere within it is counted as not exceeding δ.
 
 The tree can be an expert classification or one estimated from data (UPGMA,
 neighbour-joining, a Bayesian consensus tree), and the divergence the mean of
